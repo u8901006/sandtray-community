@@ -1,0 +1,104 @@
+/* 2026-12-22 OPT-01 介面整理（Claude Opus 5.6，使用者指示）。放在 style.css 之後，只調外觀與空間，不改按鈕名稱與行為。
+   1 頁首變矮，空間給沙盤。2 最小字 12px，淡字加深到對比 4.5 以上。3 手機的沙盤工具縮成兩排，不再蓋住半個沙盤。 */
+:root{--ink:#2f3a33;--soft:#5d6558;--line:#dcdccf;--paper:#fffdf8;--sage:#4f6b57;--sage-tint:#e3ebdf;--lift:0 1px 2px #2f3a3314,0 6px 18px #2f3a331a;color:var(--ink)}
+button{transition:background-color .15s,border-color .15s,box-shadow .15s,color .15s}
+button:active:not(:disabled){transform:translateY(1px)}
+/* 只動按鈕本身：浮動面板靠 transform 定位，按住時動到它會讓整塊跳開、點擊落空。 */
+@media(prefers-reduced-motion:reduce){button{transition:none}button:active:not(:disabled){transform:none}}
+button:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #3f7a5c;outline-offset:2px}
+
+/* 頁首與會談列 */
+header{height:64px;padding:0 24px}
+.brand{gap:12px}.brand-mark{font-size:32px;line-height:1}h1{font-size:20px;letter-spacing:2px}
+.brand p{font-size:12px;color:var(--soft);margin-top:2px;letter-spacing:.5px}
+.session,.chrome-toggle{font-size:13px}.session{color:var(--soft)}
+.chrome-toggle{border-color:var(--line);border-radius:999px;background:var(--paper);padding:7px 14px;color:var(--ink)}
+.session-tools a{display:inline-flex;align-items:center;min-height:30px;padding:0 14px;border-radius:999px;background:var(--sage);color:#fff;text-decoration:none;font-size:13px;font-weight:600}
+.session-tools a:hover{background:#3f5947}
+
+/* 面板文字 */
+aside{padding:20px 18px}
+.library h2,.inspector h2{font-size:19px;line-height:1.5}
+.section-kicker{font-size:12px;letter-spacing:1px;color:var(--soft);margin-bottom:4px}
+.muted{font-size:13px;line-height:1.7;color:var(--soft);margin-top:4px}
+.dev-note,.library-note,.library-note p,.asset-card small,.canvas-footer,.canvas-footer small{color:var(--soft);font-size:12px}
+.search{margin:14px 0 12px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:0 12px}
+.search:focus-within{border-color:#3f7a5c;box-shadow:0 0 0 3px #3f7a5c33}.search input:focus-visible{outline:0}
+.search span{font-size:20px;color:var(--soft)}.search input{font-size:14px}
+.shelf-group{font-size:12px;letter-spacing:-.4px;white-space:nowrap}
+.categories button{font-size:12px;border:1px solid var(--line);background:var(--paper)}
+
+/* 物件卡片：圖大一點，選到和滑過時看得出來 */
+.asset-card{width:100%;background:linear-gradient(#fffefb,#f4f2e9);border-color:var(--line);border-radius:14px;padding:6px 6px 10px;font-size:13px;line-height:1.35}
+.asset-card:hover:not(:disabled){background:#fffefb;border-color:#a9b8a5;box-shadow:var(--lift)}
+.asset-card.chosen{border-color:var(--sage);box-shadow:0 0 0 2px var(--sage);background:var(--sage-tint)}
+.asset-illustration img{transition:transform .18s}.asset-card:hover:not(:disabled) .asset-illustration img{transform:scale(1.07)}
+@media(prefers-reduced-motion:reduce){.asset-illustration img,.asset-card:hover:not(:disabled) .asset-illustration img{transition:none;transform:none}}
+
+/* 沙盤 */
+main{padding:12px 14px 0}
+.viewport{border-color:#d3d0c2;border-radius:18px;box-shadow:inset 0 0 0 1px #fff6}
+main>.garden-enter{align-self:flex-start;margin:0 0 10px;padding:8px 18px;border:1px solid var(--line);background:var(--paper);color:var(--sage);font-weight:600}
+main>.garden-enter:hover{background:var(--sage-tint)}
+.camera-tools,.sand-tools,.placement,.quick-tools,.help-button,.viewport>.walk-button,.scope-button,.tunnel-button,.ribbon-button{border-color:#e3e0d3;box-shadow:var(--lift)}
+.camera-tools,.sand-tools{border-radius:16px;padding:5px}
+.camera-tools button,.sand-tools button{border-radius:11px;font-size:12px}
+.sand-tools button[aria-pressed=true]{background:var(--sage)}
+.camera-tools button[aria-pressed=true]{background:var(--sage-tint);color:#2c4735;font-weight:600}
+.sand-tools small{color:var(--soft);font-size:12px}
+.sand-tools input[type=range],.inspector input[type=range]{accent-color:var(--sage)}
+.empty-hint{top:118px;color:#4c5747}.empty-hint span{font-size:17px}.empty-hint small{font-size:13px;color:#59634f}
+.canvas-footer{padding:10px 4px}
+
+.sand-tools button{padding:6px 9px}.sand-tools .water input{width:92px}
+/* 其餘 9–11px 的說明字一律 12px */
+.tray-setup,.tray-setup *,.credits,.credits *,.privacy-note,.privacy-note *,.library details,.library details *,.inspector details,.coordinates label,.slider output,.small,.provenance,.load-status,.sand-tools .water,.inspector .privacy-note p,.mode button,.remove,.placement,.scene-list button,.count,.recent-label,.holder-badge,.scope-panel small,.tunnel-panel small,.tunnel-row button,.ribbon-panel small,.companion-panel small,.walk-panel small{font-size:12px}
+.credits,.privacy-note,.privacy-note p,.library details,.inspector details,.coordinates label,.slider output,.provenance,.load-status,.scope-panel small,.tunnel-panel small,.ribbon-panel small,.companion-panel small{color:var(--soft)}
+/* 中等寬度時工具列會折成三排，提示字往下讓 */
+@media(min-width:761px) and (max-width:1240px){.empty-hint{top:128px}.empty-hint span{font-size:16px}.empty-hint small{margin-top:4px}}
+@media(max-width:1100px) and (min-width:761px){.sand-tools>small[data-testid=water-hint]{display:none}}
+
+@media(min-width:761px){.workspace,.workspace>main{min-height:calc(100vh - 119px)}}
+@supports(height:100dvh){@media(min-width:761px){.workspace>main{min-height:calc(100dvh - 119px)}}}
+/* 收起上方面板後，沙盤吃滿剩下的高度（原本底下留 40 多 px 空白）。 */
+@media(min-width:761px){.app.chrome-collapsed .workspace:not(.library-closed.inspector-closed)>main .viewport{height:calc(100vh - 60px)}}
+@supports(height:100dvh){@media(min-width:761px){.app.chrome-collapsed .workspace:not(.library-closed.inspector-closed)>main .viewport{height:calc(100dvh - 60px)}}}
+@media(min-width:400px) and (max-width:760px){.camera-tools:not(.mood-tools) button{white-space:nowrap;letter-spacing:-.8px}}
+
+@media(max-width:760px){
+ header{height:52px;padding:0 12px}.brand{gap:8px}.brand-mark{font-size:24px}h1{font-size:17px;letter-spacing:1px;white-space:nowrap}
+ .session{gap:6px;font-size:12px;white-space:nowrap}.session .divider{margin:0 2px}.chrome-toggle{margin-left:4px;padding:6px 10px;font-size:12px}
+ main{padding:6px 6px 0}.workspace>main{height:calc(100svh - 168px);min-height:470px}
+ main>.garden-enter{margin:0 0 6px;min-height:36px;padding:6px 14px}
+ /* 五種工具一排（圖示在上），水位、復原、收起一排；說明留給「？」。 */
+ .sand-tools:not(.collapsed){display:grid;grid-template-columns:repeat(5,minmax(0,1fr));left:8px;right:62px;top:8px;max-width:none;gap:2px}
+ .sand-tools:not(.collapsed)>button{flex-direction:column;justify-content:center;gap:1px;min-height:46px;padding:3px 0;white-space:nowrap;font-size:12px;letter-spacing:-.9px}
+ .sand-tools:not(.collapsed)>.water{font-size:12px;grid-column:1/-1;margin:0;padding:2px 8px}
+ .sand-tools:not(.collapsed)>.water input{flex:1;min-width:0}
+ .sand-tools:not(.collapsed)>.water~button{grid-column:span 2;min-height:36px}
+ .sand-tools:not(.collapsed)>.water~.tools-toggle{grid-column:auto/-1;flex-direction:row}
+ .sand-tools>.spray-colors{grid-column:1/-1}
+ .sand-tools>small[data-testid=water-hint]{display:none}
+ .empty-hint{top:158px}.camera-tools:not(.mood-tools) button{padding-left:0;padding-right:0}
+ /* 放置中的「放在中央／取消」排在工具列下面，不被工具列蓋住。 */
+ .placement{top:150px;z-index:6;width:max-content;max-width:calc(100% - 16px)}.placement button{white-space:nowrap;flex:none}
+ .session-tools{padding-left:12px;padding-right:12px;gap:4px 10px}.session-tools a{min-height:36px}
+ .canvas-footer{padding:6px 2px}.canvas-footer>small{display:none}
+}
+
+/* 收合列固定 40px（沙盤高度依它計算）；下方提示列固定高度，文字換行或變短時沙盤不會跟著跳。 */
+.chrome-bar{padding-top:2px;padding-bottom:2px}.chrome-bar .chrome-toggle{padding-top:5px;padding-bottom:5px;line-height:20px}
+@media(min-width:761px){.canvas-footer{min-height:64px;padding-top:9px;padding-bottom:9px;box-sizing:border-box;align-items:center}.canvas-footer>span,.canvas-footer>small{line-height:18px}}
+@media(max-width:360px){
+ /* 頁首放不下：只拿掉「僅此頁暫存」這行字（下方說明已有同一句），狀態與收起鈕保留。 */
+ .session .divider{display:none}.session{font-size:0}.session>*{font-size:12px}.brand{gap:6px}
+ .sand-tools:not(.collapsed)>button{white-space:normal;line-height:14px}.empty-hint{display:none}
+}
+/* 面板全部收起：提示列只留一排按鈕的高度，沙盤再多 20px。 */
+@media(min-width:761px){
+ .app.chrome-collapsed .workspace.library-closed.inspector-closed>main .viewport{height:calc(100vh - 84px)}
+ .app.chrome-collapsed .workspace.library-closed.inspector-closed>main .canvas-footer{flex-direction:row;min-height:44px;height:44px;padding:4px 12px;flex-wrap:nowrap}
+ .app.chrome-collapsed .workspace.library-closed.inspector-closed>main .canvas-footer>span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+}
+@media(min-width:761px) and (max-width:1100px){.app.chrome-collapsed .workspace.library-closed.inspector-closed>main .canvas-footer>small{display:none}}
+@supports(height:100dvh){@media(min-width:761px){.app.chrome-collapsed .workspace.library-closed.inspector-closed>main .viewport{height:calc(100dvh - 84px)}}}

@@ -3,11 +3,14 @@ import {useThree} from '@react-three/fiber';
 import {AdditiveBlending,BufferAttribute,BufferGeometry,DataTexture,LinearFilter,PMREMGenerator,RGBAFormat,UnsignedByteType,type DirectionalLight} from 'three';
 import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
 import {isSoftwareRenderer,rendererName} from './presence';
+import {loadRoomProbe} from './tray-room';
 import {MOOD_LOOK,MOTE_COUNT,motePosition,haloAlpha,type RoomMood,type Glow} from './room-moods';
                                                                     
 
                                                                                                                                       
 export function roomEnvironmentEnabled(name:string|undefined|null){return !isSoftwareRenderer(name);}
+                                                                                         
+export function roomDpr(rich:boolean,coarsePointer:boolean):[number,number]{return rich&&!coarsePointer?[1.5,2]:[1,1.5];}
                                                                                                                                               
 export function roomLights(rich:boolean,mood:RoomMood='day'){return rich?MOOD_LOOK[mood].rich:MOOD_LOOK[mood].plain;}
                                                                                      
@@ -18,9 +21,11 @@ export function RoomLighting({ready,shadows=false,onShadows,mood='day'}:{ready:b
                                                                                                                                    
  const environmentNow=useRef(lights.environment);environmentNow.current=lights.environment;
  useEffect(()=>{if(!rich||!ready)return;
-  const generator=new PMREMGenerator(gl),room=new RoomEnvironment(),target=generator.fromScene(room,.04);generator.dispose();room.dispose();
+  const generator=new PMREMGenerator(gl),room=new RoomEnvironment();let target=generator.fromScene(room,.04),live=true;room.dispose();
   const previous=scene.environment,previousIntensity=scene.environmentIntensity;scene.environment=target.texture;scene.environmentIntensity=environmentNow.current;invalidate();
-  return()=>{if(scene.environment===target.texture){scene.environment=previous;scene.environmentIntensity=previousIntensity;}target.dispose();invalidate();};
+                                                                                                                                                      
+  void loadRoomProbe().then(probe=>{if(!live){probe.dispose();return;}const next=generator.fromEquirectangular(probe),old=target;probe.dispose();target=next;if(scene.environment===old.texture)scene.environment=next.texture;old.dispose();invalidate();}).catch(()=>{}).finally(()=>generator.dispose());
+  return()=>{live=false;if(scene.environment===target.texture){scene.environment=previous;scene.environmentIntensity=previousIntensity;}target.dispose();invalidate();};
  },[rich,ready,gl,scene,invalidate]);
  const sun=useRef<DirectionalLight>(null);
                                                                                                                                      

@@ -1,8 +1,10 @@
 import {useEffect,useMemo,useRef,useState} from 'react';
 import {useThree,type ThreeEvent} from '@react-three/fiber';
 import {ExtrudeGeometry,Shape,Path,ShapeGeometry,BufferGeometry,BufferAttribute,DoubleSide,Raycaster,Vector3,Vector2,Vector4,Color,DataTexture,RedFormat,UnsignedByteType,LinearFilter,ClampToEdgeWrapping,ShaderMaterial,type Mesh} from 'three';
-import {createTrayTextures} from './tray-textures';
-import {TrayModel,traySize,sandHeightsY,sandVerticesXZ,sandIndex,surfaceY,BLUE_WALL_INSET,BLUE_LIP_Y,CIRCLE_SEGMENTS,cellAt,type Point} from './tray-model';
+import {grainUv,useTrayTextures,TrayTable,type TrayTextures} from './tray-room';
+import {roomEnvironmentEnabled} from './room-lighting';
+import {rendererName} from './presence';
+import {TrayModel,traySize,sandHeightsY,sandVerticesXZ,sandIndex,surfaceY,BLUE_WALL_INSET,BLUE_LIP_Y,WALL_RISE,CIRCLE_SEGMENTS,cellAt,type Point} from './tray-model';
 import {surfaceU8,DEFAULT_RADIUS_CM} from '../../../packages/sand-engine/src/core';
 import {SPRAY_RADIUS_CM} from '../../../packages/sand-engine/src/paint';
 import {clampToTray,CM_PER_UNIT,SPRAY_COLORS,type TrayId,type TrayConfig} from '../../../packages/protocol/src/index';
@@ -13,13 +15,15 @@ import {clampToTray,CM_PER_UNIT,SPRAY_COLORS,type TrayId,type TrayConfig} from '
                                                                                                                                    
                                                                                                                                  
                                
-const RIM=0.25,WALL_TOP=0.08,BLUE='#1F5F8B',RIPPLES=8,RIM_BEVEL=.03;
+const RIM=0.25,BLUE='#1F5F8B',RIPPLES=8,RIM_BEVEL=.03;
                                                                                                                                       
                                                                                                                                       
                                                                                                                               
                   
 export {BLUE_WALL_INSET};
-                                                                                                                                     
+                                                                                                                                       
+                                                                                                         
+                                                                                                                                    
                                                                                                                                         
 export type SandTool='dig'|'mound'|'smooth';
                                                                                                                 
@@ -51,16 +55,17 @@ function shapeOf(points:[number,number][],hole?:[number,number][]){
 }
                                                                                                
 function flat<T extends BufferGeometry>(geometry:T){geometry.rotateX(Math.PI/2);return geometry;}
-export function createShell(config:TrayConfig){
- const depth=traySize(config).depth,bottom=-depth-.08,inner=trayOutline(config),outer=trayOutline(config,RIM),blue=trayOutline(config,-BLUE_WALL_INSET);
- const rim=flat(new ExtrudeGeometry(shapeOf(outer,inner),{depth:.16,steps:1,bevelEnabled:true,bevelSegments:3,bevelSize:RIM_BEVEL,bevelThickness:.03,curveSegments:1}));
+                                                                                                                               
+export function createShell(config:TrayConfig,bottom=-traySize(config).depth-.08){
+ const size=traySize(config),depth=size.depth,inner=trayOutline(config),outer=trayOutline(config,RIM),blue=trayOutline(config,-BLUE_WALL_INSET);
+ const rail=flat(new ExtrudeGeometry(shapeOf(outer,inner),{depth:.16,steps:1,bevelEnabled:true,bevelSegments:3,bevelSize:RIM_BEVEL,bevelThickness:.03,curveSegments:1}));
                                                                                                 
- rim.translate(0,.08,0);
- const walls=flat(new ExtrudeGeometry(shapeOf(outer,inner),{depth:WALL_TOP-bottom,bevelEnabled:false,curveSegments:1}));walls.translate(0,WALL_TOP-.08,0);
+ rail.translate(0,WALL_RISE+.08,0);const rim=grainUv(rail,config,size);
+ const sides=flat(new ExtrudeGeometry(shapeOf(outer,inner),{depth:WALL_RISE+.08-bottom,bevelEnabled:false,curveSegments:1}));sides.translate(0,WALL_RISE,0);const walls=grainUv(sides,config,size);
  const floor=flat(new ShapeGeometry(shapeOf(inner)));floor.translate(0,-depth,0);
-                                                                                                                                       
+                                                                                                                                                       
  const strip=new BufferGeometry(),n=blue.length,pos=new Float32Array(n*2*3),index:number[]=[];
- blue.forEach(([x,z],k)=>{pos.set([x,-depth,z,x,0,z],k*6);const a=k*2,b=((k+1)%n)*2;index.push(a,b,a+1,b,b+1,a+1);});
+ blue.forEach(([x,z],k)=>{pos.set([x,-depth,z,x,WALL_RISE,z],k*6);const a=k*2,b=((k+1)%n)*2;index.push(a,b,a+1,b,b+1,a+1);});
  strip.setAttribute('position',new BufferAttribute(pos,3));strip.setIndex(index);strip.computeVertexNormals();
  const lip=flat(new ShapeGeometry(shapeOf(inner,blue)));lip.translate(0,BLUE_LIP_Y,0);
  return {rim,walls,floor,strip,lip,dispose(){rim.dispose();walls.dispose();floor.dispose();strip.dispose();lip.dispose();}};
@@ -182,9 +187,9 @@ export function createWater(model:TrayModel){
 export const BRUSH_RADIUS_UNITS=DEFAULT_RADIUS_CM/CM_PER_UNIT;
 export const SPRAY_RADIUS_UNITS=SPRAY_RADIUS_CM/CM_PER_UNIT;
 export type HoverHandler=(hover:{trayId:TrayId;x:number;z:number}|null)=>void;
-function SandTray({id,x,model,textures,placing,sculpt,onPlace,onHover,sky,hidden=false}:{sky?:{zenith:string;horizon:string};hidden?:boolean;id:TrayId;x:number;model:TrayModel;textures:ReturnType<typeof createTrayTextures>;placing:boolean;sculpt:SculptHandlers;onPlace:(trayId:TrayId,x:number,z:number,event:ThreeEvent<MouseEvent>)=>void;onHover?:HoverHandler}){
+function SandTray({id,x,model,textures,placing,sculpt,onPlace,onHover,sky,hidden=false,bottom}:{bottom:number;sky?:{zenith:string;horizon:string};hidden?:boolean;id:TrayId;x:number;model:TrayModel;textures:TrayTextures;placing:boolean;sculpt:SculptHandlers;onPlace:(trayId:TrayId,x:number,z:number,event:ThreeEvent<MouseEvent>)=>void;onHover?:HoverHandler}){
  const {invalidate,controls,gl}=useThree();const [config,setConfig]=useState(model.config);
- const sand=useMemo(()=>createSand(model),[model,config]);const shell=useMemo(()=>createShell(config),[config]);const water=useMemo(()=>id==='wet'?createWater(model):null,[model,config,id]);
+ const sand=useMemo(()=>createSand(model),[model,config]);const shell=useMemo(()=>createShell(config,bottom),[config,bottom]);const water=useMemo(()=>id==='wet'?createWater(model):null,[model,config,id]);
  const mesh=useRef<Mesh>(null);const [level,setLevel]=useState(model.water);
  const active=useRef(false);const orbit=controls as unknown as {enabled:boolean}|null;
  const marker=useRef<Mesh>(null);const showMarker=placing||!!sculpt.tool;
@@ -224,8 +229,8 @@ function SandTray({id,x,model,textures,placing,sculpt,onPlace,onHover,sky,hidden
                             
  return <group position={[x,0,0]} visible={!hidden} userData={{sandtrayTrayId:id}}>
   {/* wood shell: outer walls (no lid, so the blue inside stays visible) and the rim, following the tray outline */}
-  <mesh geometry={shell.walls} receiveShadow><meshStandardMaterial map={textures.wood} color="#e5d8c4" roughness={.75}/></mesh>
-  <mesh geometry={shell.rim} castShadow receiveShadow><meshStandardMaterial map={textures.wood} color="#eddfcb" roughness={.65}/></mesh>
+  <mesh geometry={shell.walls} castShadow receiveShadow><meshStandardMaterial key={textures.id} map={textures.wood} normalMap={textures.woodNormal} normalScale={[.5,.5]} roughnessMap={textures.woodRoughness} color={textures.woodNormal?"#cfd6da":"#e5d8c4"} roughness={textures.woodNormal?1:.75}/></mesh>
+  <mesh geometry={shell.rim} castShadow receiveShadow><meshStandardMaterial key={textures.id} map={textures.wood} normalMap={textures.woodNormal} normalScale={[.5,.5]} roughnessMap={textures.woodRoughness} color={textures.woodNormal?"#dbe1e4":"#eddfcb"} roughness={textures.woodNormal?.85:.65}/></mesh>
   {/* blue inside: floor and inner wall */}
   <mesh geometry={shell.floor}><meshStandardMaterial color={BLUE} side={DoubleSide} roughness={.55}/></mesh>
   <mesh geometry={shell.strip}><meshStandardMaterial color={BLUE} side={DoubleSide} roughness={.55}/></mesh>
@@ -248,8 +253,9 @@ function SandTray({id,x,model,textures,placing,sculpt,onPlace,onHover,sky,hidden
   {water&&level>0&&<mesh geometry={water.geometry} material={water.material} position={[0,-depth+level*depth,0]} renderOrder={1} raycast={()=>null}/>}
  </group>;
 }
-export function SandtraySurface({models,offsets,placing,sculpt,onPlace,onHover,sky,hidden=null}:{models:Record<TrayId,TrayModel>;offsets:Record<TrayId,number>;hidden?:TrayId|null;placing:boolean;sculpt:SculptHandlers;onPlace:(trayId:TrayId,x:number,z:number,event:ThreeEvent<MouseEvent>)=>void;onHover?:HoverHandler;sky?:{zenith:string;horizon:string}}){
- const [textures]=useState(createTrayTextures);const {gl}=useThree();
- useEffect(()=>{for(const map of [textures.sand,textures.normal,textures.wood])map.anisotropy=Math.min(8,gl.capabilities.getMaxAnisotropy());return()=>{textures.dispose();};},[textures,gl]);
- return <group>{(['dry','wet'] as const).map(id=><SandTray key={id} id={id} x={offsets[id]} model={models[id]} hidden={hidden===id} textures={textures} placing={placing} sculpt={sculpt} onPlace={onPlace} onHover={onHover} sky={sky}/>)}</group>;
+export function SandtraySurface({models,offsets,placing,sculpt,onPlace,onHover,sky,hidden=null,table}:{/** Page background behind the table; unset = no table (garden, walk-in view). */table?:string;models:Record<TrayId,TrayModel>;offsets:Record<TrayId,number>;hidden?:TrayId|null;placing:boolean;sculpt:SculptHandlers;onPlace:(trayId:TrayId,x:number,z:number,event:ThreeEvent<MouseEvent>)=>void;onHover?:HoverHandler;sky?:{zenith:string;horizon:string}}){
+ const {gl}=useThree();const rich=useMemo(()=>roomEnvironmentEnabled(rendererName(gl)),[gl]);const {tray:textures,table:tableTextures}=useTrayTextures(rich);
+ const sizes=(['dry','wet'] as const).filter(id=>id!==hidden).map(id=>({x:offsets[id],shape:models[id].config.shape,x2:traySize(models[id].config).x/2+RIM,z2:traySize(models[id].config).z/2+RIM}));
+ const bottom=-Math.max(traySize(models.dry.config).depth,traySize(models.wet.config).depth)-.08;
+ return <group>{table&&tableTextures&&sizes.length>0&&<TrayTable textures={tableTextures} y={bottom} background={table} trays={sizes.map(s=>({x:s.x,halfX:s.x2,halfZ:s.z2,shape:s.shape}))}/>}{(['dry','wet'] as const).map(id=><SandTray key={id} id={id} x={offsets[id]} model={models[id]} hidden={hidden===id} textures={textures} placing={placing} sculpt={sculpt} onPlace={onPlace} onHover={onHover} sky={sky} bottom={bottom}/>)}</group>;
 }

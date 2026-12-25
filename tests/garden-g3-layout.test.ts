@@ -3,6 +3,7 @@ import {readFileSync} from 'node:fs';
 import {inTrayFocus,builtGround,plantedTrunks,GATE,BAMBOO_GROVE,PAGODA,POND_TORO,FINIAL_POSTS,LILY_ZONE,KOI_ZONE,WATER_Y,POND,POND_MIRROR,BRIDGE_POSTS,BRIDGE_WALK,TRAYS,LANTERNS,GARDEN_STOPS,PAVILION_POSTS,MOOD_SUN,VISIBLE_SUN,sunVector,azimuthOf,elevationOf,gardenFloor} from '../apps/web/src/garden-layout';
 import {gardenStops,gardenFloor as navigationFloor} from '../apps/web/src/garden-navigation';
 import {LANTERNS as extrasLanterns,BEAM_SUNS} from '../apps/web/src/garden-extras';
+import {requireLocalAssets} from './runtime/local-asset-gate';
                                                                                     
 function glbPositions(file:string,nodeName:string){
  const b=readFileSync(file),view=new DataView(b.buffer,b.byteOffset,b.byteLength),len=view.getUint32(12,true),j=JSON.parse(new TextDecoder().decode(b.subarray(20,20+len))),bin=20+len+8;
@@ -21,9 +22,11 @@ describe('single source of garden coordinates',()=>{
   expect(gardenStops).toBe(GARDEN_STOPS);expect(navigationFloor).toBe(gardenFloor);
   expect(MOOD_SUN).toEqual({day:[24,38,12],sunset:[-35,12,18],evening:[-25,4,-25]});expect(BEAM_SUNS).toEqual([MOOD_SUN.day,MOOD_SUN.sunset]);
  });
- it('bridge posts match the posts in the shipped garden GLB (Weathered_Cedar)',()=>{
-  const cedar=glbPositions('apps/web/public/environments/garden-v3/garden-low.glb','Garden_Weathered_Cedar');
+ it('bridge posts match the posts in the shipped garden GLB (Weathered_Cedar)',ctx=>{
   expect(BRIDGE_POSTS.length).toBe(18);
+  const garden='apps/web/public/environments/garden-v3/garden-low.glb';
+  requireLocalAssets(ctx,[garden],'garden-v3 GLB');
+  const cedar=glbPositions(garden,'Garden_Weathered_Cedar');
   for(const post of BRIDGE_POSTS){const near=cedar.filter(([x,,z])=>Math.hypot(x-post.x,z-post.z)<.12);expect(near.length,`${post.x},${post.z}`).toBeGreaterThan(0);
    const top=Math.max(...near.map(v=>v[1]));expect(Math.abs(top-post.top),`${post.x},${post.z} top ${top}`).toBeLessThan(.08);}
  });

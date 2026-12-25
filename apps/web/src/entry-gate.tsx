@@ -2,11 +2,13 @@ import {useEffect,useState,type ReactNode} from 'react';
 import {api} from './shared-room';
 import {decideEntry,gateEnforced,inviteFromHash,parseSession,roomSearch,sessionFailure,type SessionCheck} from './entry-decision';
 import './entry-gate.css';
+import {LanguagePicker} from './i18n/picker';
 const GRAINS=Array.from({length:18},(_,i)=>i);
 function Stage({children,view}:{children:ReactNode;view:string}){
  return <main className="entry" data-testid="entry-gate" data-view={view}>
   <div className="entry-sky" aria-hidden="true"><span className="entry-sun"/>{GRAINS.map(i=><i key={i} className="entry-grain" style={{['--i' as string]:i}}/>)}</div>
   <div className="entry-tray" aria-hidden="true"><div className="entry-tray-water"/><div className="entry-tray-sand"/></div>
+  <LanguagePicker className="on-stage"/>
   <section className="entry-panel">
    <p className="entry-kicker">SANDTRAY</p>
    <h1 className="entry-title">一方沙盤</h1>

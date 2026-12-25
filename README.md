@@ -1,16 +1,18 @@
 ---
 title: "Sandtray Community — 公開候選版"
-description: "可自行架設的雙人 3D 沙盤；270 件 CC0 模型、16 件庭園植被、自製布與隧道及自然庭園。"
-date: 2026-11-01
+description: "可自行架設的雙人 3D 沙盤；270 件 CC0 模型、16 件庭園植被、34 件自製物件、五種介面語言、物件陳列室及自然庭園。"
+date: 2026-12-25
 tags: [sandtray, community, self-hosted]
 ---
 # Sandtray Community
 
-公開儲存庫：https://github.com/u8901006/sandtray-community 。此為 0.1.0-public.2 候選預覽版。
+公開儲存庫：https://github.com/u8901006/sandtray-community 。此為 0.1.0-public.3 候選預覽版。
 
-雙人 3D 沙盤，包含兩座沙盤、物件擺放與動畫、逐物件操作授權、撤回、同步、會談內保存恢復、PNG 匯出、蓋布、兩盤之間隧道、緞帶連結、情緒噴罐、望遠鏡與小夥伴，以及可探索的自然庭園。本版本是公開候選版，尚未完成正式臨床發布驗收。
+雙人 3D 沙盤，包含兩座沙盤、物件擺放與動畫、逐物件操作授權、撤回、同步、會談內保存恢復、PNG 匯出、蓋布、兩盤之間隧道、緞帶連結、情緒噴罐、望遠鏡與小夥伴，可以走進去選物件的陳列室、走進沙盤漫步，以及可探索的自然庭園。介面有繁體中文、English、日本語、简体中文、한국어五種，每人各選各的。本版本是公開候選版，尚未完成正式臨床發布驗收。
 
-程式碼、專案自製練習模型、程序化建模的布與隧道、庭園原創部分與合成音效：**AGPL-3.0-only**。270 件 Kenney／Quaternius 模型、16 件庭園植被及庭園內的 Poly Haven 貼圖維持 **CC0-1.0**，詳見 [素材與授權](THIRD_PARTY_NOTICES.md)。
+程式碼、專案自製練習模型、自製的布、隧道、聖誕與台美節日物件（34 件）、陳列室與沙盤房間、庭園原創部分與合成音效：**AGPL-3.0-only**。270 件 Kenney／Quaternius 模型、16 件庭園植被及庭園內的 Poly Haven 貼圖維持 **CC0-1.0**，詳見 [素材與授權](THIRD_PARTY_NOTICES.md)。
+
+英、日、簡中、韓的譯文由模型產生，尚未經母語者審稿。同意條款等文字給真實使用者看之前，請自行找人校對。
 
 ## 本機開始
 
@@ -66,4 +68,4 @@ apps/worker/wrangler.jsonc 是無正式帳號 ID 的本機範例。部署前另�
 
 PUBLIC_EXPORT.json 記錄來源 commit、公開檔案雜湊與素材清單；它是匯出時的完整性快照。修改後雜湊驗證會失敗，請由維護者審查並重產自己的 manifest，不能以忽略驗證偽裝成原版。
 
-庭園重建工具位於 tools/assets，需要 Blender 與 Python；原創網格、程序材質及音效來源隨附，Poly Haven 原始貼圖與來源記錄在 assets/garden-pbr-v1。Blender 重建不是 npm 安裝步驟，本次不宣稱已實跑重建。
+庭園重建工具位於 tools/assets，陳列室、沙盤房間與節日物件的產生腳本位於 tools/blender，需要 Blender 與 Python；原創網格、程序材質及音效來源隨附，Poly Haven 原始貼圖與來源記錄在 assets/garden-pbr-v1。Blender 重建不是 npm 安裝步驟，本次不宣稱已實跑重建。

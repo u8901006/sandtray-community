@@ -6,7 +6,9 @@ import {loadGardenPreferences,defaultGardenPreferences} from '../apps/web/src/ga
 import {grassClumpGeometry,plantVariants,GRASS_BUDGET} from '../apps/web/src/garden-vegetation';
 import {bakeGardenGround} from '../apps/web/src/garden-ground';
 import {patchGardenMaterial,createFogUniforms,createGroundUniforms} from '../apps/web/src/garden-shaders';
-import {assetById,provenanceIssues} from '../packages/asset-catalog/src/index';
+import {assetById,provenanceIssues,resolveAsset} from '../packages/asset-catalog/src/index';
+import megakits from '../packages/asset-catalog/src/megakits-v1.json';
+import {superseded593} from './art-593';
                                                                                                                     
 const heightOf=(kind:PlantKind,variant:string,scale:number)=>VARIANTS[kind].find(v=>v.id===variant)!.height*scale;
 describe('garden planting layout',()=>{
@@ -62,7 +64,14 @@ describe('garden planting layout',()=>{
   }
  });
  it('every planted variant is a CC0 model already in the catalog',()=>{
-  for(const id of plantVariants('cinema')){const asset=assetById.get(id);expect(asset,id).toBeDefined();expect(asset!.provenance.license).toBe('CC0-1.0');expect(provenanceIssues(asset!)).toEqual([]);expect(asset!.url).toMatch(/^\/imported-assets\/megakits-v1\//);}
+  for(const id of plantVariants('cinema')){
+   const asset=assetById.get(id);expect(asset,id).toBeDefined();
+                                                                                                                                                                                                            
+   const s593=superseded593.get(id);
+   if(s593){expect(asset!.version,id).toBe(s593.version);expect(asset!.provenance.license,id).toBe('PROJECT-OWN');expect(provenanceIssues(asset!)).toEqual([]);}
+   const original=s593?resolveAsset(id,megakits.find(r=>r.id===id)!.version)!:asset!;
+   expect(original,id).toBeDefined();expect(original.provenance.license).toBe('CC0-1.0');expect(provenanceIssues(original)).toEqual([]);expect(original.url).toMatch(/^\/imported-assets\/megakits-v1\//);
+  }
  });
 });
 describe('garden tiers and switches (guardrail 2)',()=>{

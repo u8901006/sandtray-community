@@ -1,5 +1,7 @@
 import {useCallback,useEffect,useState} from 'react';
 import {api} from './shared-room';
+import {languageTag,useLanguage} from './i18n';
+import {LanguagePicker} from './i18n/picker';
 import './admin-panel.css';
                                                                           
 type Therapist={participantId:string;displayName:string|null;isAdmin:boolean;active:boolean};
@@ -8,8 +10,11 @@ type Audit={at:number;actor:string;action:string;target:string;detail:string|nul
 type Directory={me:string;therapists:Therapist[];enrollments:Enrollment[];audit:Audit[]};
 const ACTIONS:Record<string,string>={enrollment_created:'產生加入連結',enrollment_revoked:'作廢加入連結',enrollment_redeemed:'完成加入',therapist_deactivated:'停用治療師'};
 const ERRORS:Record<string,string>={LAST_ADMIN:'這是最後一位管理員，不能停用。請先加入另一位管理員。',PERMISSION_DENIED:'找不到這筆資料，或你已沒有管理權限。重新整理後再試。',INVALID_PAYLOAD:'名字需要 1 到 60 個字。',UNAUTHENTICATED:'登入已失效，請重新登入。'};
-const time=(ms:number)=>new Date(ms).toLocaleString('zh-TW',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit',hour12:false});
+const time=(ms:number)=>new Date(ms).toLocaleString(languageTag(),{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit',hour12:false});
+                                                                                                         
+const ParticipantName=({name}:{name:string|null})=>name===null?<>（未命名）</>:<span translate="no">{name}</span>;
 export function AdminPanel(){
+ useLanguage();
  const [state,setState]=useState<'loading'|'login'|'denied'|'error'|'ready'>('loading'),[data,setData]=useState<Directory|null>(null);
  const [name,setName]=useState(''),[grantAdmin,setGrantAdmin]=useState(false),[link,setLink]=useState<{link:string;name:string;expiresAt:number}|null>(null);
  const [confirm,setConfirm]=useState<Therapist|null>(null),[notice,setNotice]=useState(''),[busy,setBusy]=useState(false),[copied,setCopied]=useState(false);
@@ -26,7 +31,7 @@ export function AdminPanel(){
  </main>;
  const active=data.therapists.filter(t=>t.active),inactive=data.therapists.filter(t=>!t.active);
  return <main className="admin" data-testid="admin-panel" data-state="ready">
-  <header className="admin-head"><div><p className="admin-kicker">一方沙盤 · 帳號管理</p><h1>治療師與管理員</h1></div><a href="/">回到沙盤</a></header>
+  <header className="admin-head"><div><p className="admin-kicker">一方沙盤 · 帳號管理</p><h1>治療師與管理員</h1></div><LanguagePicker/><a href="/">回到沙盤</a></header>
   {notice&&<p className="admin-notice" role="alert">{notice}</p>}
   <section className="admin-block" aria-labelledby="admin-add">
    <h2 id="admin-add">新增治療師</h2>
@@ -38,7 +43,7 @@ export function AdminPanel(){
     <button className="admin-primary" disabled={busy||!name.trim()}>產生加入連結</button>
    </form>
    {link&&<div className="admin-link" data-testid="admin-new-link">
-    <p>給 <strong>{link.name}</strong> 的加入連結，{time(link.expiresAt)} 前有效。這個連結只會顯示這一次。</p>
+    <p>給 <strong translate="no">{link.name}</strong> 的加入連結，{time(link.expiresAt)} 前有效。這個連結只會顯示這一次。</p>
     <input id="admin-link-value" aria-label="加入連結" readOnly value={link.link} onFocus={e=>e.target.select()}/>
     <button onClick={()=>void copy()}>{copied?'已複製':'複製連結'}</button>
    </div>}
@@ -46,7 +51,7 @@ export function AdminPanel(){
   <section className="admin-block" aria-labelledby="admin-list">
    <h2 id="admin-list">使用中（{active.length}）</h2>
    <ul className="admin-rows">{active.map(t=><li key={t.participantId} data-testid="admin-therapist">
-    <span className="admin-name">{t.displayName??'（未命名）'}{t.participantId===data.me&&<em>（你）</em>}</span>
+    <span className="admin-name"><ParticipantName name={t.displayName}/>{t.participantId===data.me&&<em>（你）</em>}</span>
     <span className={t.isAdmin?'admin-pill admin-pill-admin':'admin-pill'}>{t.isAdmin?'管理員':'治療師'}</span>
     {confirm?.participantId===t.participantId
      ?<span className="admin-confirm">停用後對方立刻登出，之後無法登入。<button className="admin-danger" disabled={busy} onClick={()=>void run(async()=>{await api(`/api/admin/therapists/${t.participantId}/deactivate`,{});setConfirm(null);})}>確定停用</button><button onClick={()=>setConfirm(null)}>取消</button></span>
@@ -57,7 +62,7 @@ export function AdminPanel(){
    <h2 id="admin-pending">等待加入（{data.enrollments.length}）</h2>
    {data.enrollments.length===0?<p className="admin-hint">目前沒有尚未使用的加入連結。</p>:
    <ul className="admin-rows">{data.enrollments.map(e=><li key={e.id} data-testid="admin-enrollment">
-    <span className="admin-name">{e.displayName}</span>
+    <span className="admin-name" translate="no">{e.displayName}</span>
     <span className="admin-pill admin-pill-wait">{e.grantAdmin?'管理員':'治療師'} · {time(e.expiresAt)} 到期</span>
     <button className="admin-quiet" disabled={busy} onClick={()=>void run(async()=>{await api(`/api/admin/enrollments/${e.id}/revoke`,{});})}>作廢連結</button>
    </li>)}</ul>}
@@ -65,7 +70,7 @@ export function AdminPanel(){
   {inactive.length>0&&<section className="admin-block" aria-labelledby="admin-off">
    <h2 id="admin-off">已停用（{inactive.length}）</h2>
    <p className="admin-hint">要讓已停用的人回來，請重新產生加入連結給他。</p>
-   <ul className="admin-rows">{inactive.map(t=><li key={t.participantId}><span className="admin-name">{t.displayName??'（未命名）'}</span><span className="admin-pill">已停用</span></li>)}</ul>
+   <ul className="admin-rows">{inactive.map(t=><li key={t.participantId}><span className="admin-name"><ParticipantName name={t.displayName}/></span><span className="admin-pill">已停用</span></li>)}</ul>
   </section>}
   <section className="admin-block" aria-labelledby="admin-audit">
    <h2 id="admin-audit">紀錄</h2>

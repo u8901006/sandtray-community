@@ -2,6 +2,7 @@
                                                                              
 import {CM_PER_UNIT,type RoomTrays,type TunnelStyle} from '../../../packages/protocol/src/index';
 import {trayOffsets} from './tray-layout';
+import {RIM_TOP_Y} from './tray-model';
 import rows from '../../../packages/asset-catalog/src/tunnel-v1.json' with {type:'json'};
 
 export const TUNNEL_STYLES:readonly TunnelStyle[]=['arch_short','tunnel_long','play_tunnel'];
@@ -9,8 +10,10 @@ export const TUNNEL_LABEL:Record<TunnelStyle,string>={arch_short:'短拱隧道',
                                                                                                     
 export function tunnelAsset(style:TunnelStyle){const row=rows.find(r=>r.id==='TUN_'+style.toUpperCase())!;return {url:row.url,thumbnail:row.thumbnail};}
 
-                                                                                                                               
-export const RIM=0.25,RIM_TOP=0.27;
+                                                                                                                                      
+                                                                                                                                       
+                                                               
+export const RIM=0.25,RIM_TOP=RIM_TOP_Y;
                                                                                                        
 const OVERLAP=0.15;
                                                                                                    

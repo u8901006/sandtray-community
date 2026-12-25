@@ -26,6 +26,9 @@ export class RoomDurableObject extends AdmissionRoom {
  protected async schedule(s:RoomRecord){const now=Date.now();let at=Math.min(s.lastActivity+7200000,this.cleanupDue());for(const o of Object.values(s.objects)){const a=o.animation;if(a?.state!=='playing')continue;const duration=a.path?.durationMs??clipDuration(o.assetId,a.clipId,o.assetVersion);if(!a.loop&&duration!==undefined)at=Math.min(at,a.serverStartedAt+(duration-a.offsetMs)/a.speed);if(s.participants[a.initiatedBy]?.role==='therapist'){at=Math.min(at,s.clientLiveUntil);for(const g of Object.values(s.grants))if(g.active&&g.objectId===o.id&&g.participantId===a.initiatedBy)at=Math.min(at,g.expiresAt);}}await this.ctx.storage.setAlarm(Math.max(now+1,at));}
  private message(s:RoomRecord,type:string,fields:Record<string,unknown>={}){return {protocolVersion:1,type,sessionEpoch:s.sessionEpoch,serverSeq:s.serverSeq,...fields};}
  private broadcast(value:unknown){const text=JSON.stringify(value);for(const ws of this.ctx.getWebSockets()){try{ws.send(text);}catch{/* closed transport; close callback clears authority */}}}
+                                                                                                                                          
+                                                                                                                                    
+ private pushState(s:RoomRecord,only?:WebSocket){for(const ws of only?[only]:this.ctx.getWebSockets()){try{const a=ws.deserializeAttachment() as Attachment;if(s.connections[a.identity.participantId]!==a.connectionId)continue;ws.send(JSON.stringify(this.message(s,'room.state',{sceneRevision:s.sceneRevision,state:this.infoFor(s,a.identity)})));}catch{/* closed transport or no longer a member: nothing to tell it */}}}
  private snapshotEvent(s:RoomRecord){return this.message(s,'room.snapshot',{snapshotPath:`/api/rooms/${s.roomId}/snapshot`,controlEpoch:s.controlEpoch});}
  private grantEvent(s:RoomRecord,grantId:string){const g=s.grants[grantId];return this.message(s,'permission.changed',{controlEpoch:s.controlEpoch,grant:{grantId:g.id,roomId:s.roomId,sessionEpoch:g.sessionEpoch,objectId:g.objectId,therapistParticipantId:g.participantId,actions:g.actions,issuedAt:0,expiresAt:g.expiresAt,grantVersion:g.version,status:g.active?'ACTIVE':'REVOKED'}});}
  private lockEvent(s:RoomRecord,objectId:string){const l=s.leases[objectId];return this.message(s,'lock.changed',{objectId,lease:l?{leaseId:l.id,objectId,participantId:l.participantId,sessionEpoch:l.sessionEpoch,controlEpoch:l.controlEpoch,fencingToken:l.fence,expiresAt:l.expiresAt}:null});}
@@ -50,7 +53,7 @@ export class RoomDurableObject extends AdmissionRoom {
    pair[1].serializeAttachment({hash,identity,connectionId,epoch:s.sessionEpoch,window:Date.now(),normal:0,priority:0,commits:0,previews:0,invalidFrames:0} satisfies Attachment);
    for(const ws of this.ctx.getWebSockets()){if(ws===oldSocket)continue;const a=ws.deserializeAttachment() as Attachment;a.epoch=s.sessionEpoch;ws.serializeAttachment(a);}
    if(oldSocket)oldSocket.close(4001,'SEAT_TAKEN_OVER');
-   this.broadcast(this.snapshotEvent(s));await this.schedule(s);return new Response(null,{status:101,webSocket:pair[0],...(offersWsSubprotocol(request.headers)?{headers:{'Sec-WebSocket-Protocol':WS_SUBPROTOCOL}}:{})});
+   this.broadcast(this.snapshotEvent(s));this.pushState(s);await this.schedule(s);return new Response(null,{status:101,webSocket:pair[0],...(offersWsSubprotocol(request.headers)?{headers:{'Sec-WebSocket-Protocol':WS_SUBPROTOCOL}}:{})});
   }catch{return error('PERMISSION_DENIED',403);}
  }
  async webSocketMessage(ws:WebSocket,raw:string|ArrayBuffer){
@@ -74,8 +77,10 @@ export class RoomDurableObject extends AdmissionRoom {
    if(s.writerLeaseUntil<=now+5000){const writer=await this.env.SCENE_COORDINATOR_DO.getByName(s.clinicId+':'+s.sceneId).claim(s.roomId);s=this.read();if(a.epoch!==s.sessionEpoch||s.connections[identity.participantId]!==a.connectionId||cmd.controlEpoch!==s.controlEpoch)throw new Rejected('STALE_EPOCH');s.writerLeaseUntil=writer.expiresAt;}
                                                                                     
    const connection:Connection={participantId:identity.participantId,clinicId:identity.clinicId,sessionEpoch:s.sessionEpoch};
-   if(s.clientLiveUntil<=Date.now()&&Object.values(s.grants).some(g=>g.active)){for(const g of Object.values(s.grants)){g.active=false;g.version++;}s.leases={};this.save(s);this.broadcast(this.message(s,'permission.changed',{controlEpoch:s.controlEpoch,grant:null}));}
+   const expired=s.clientLiveUntil<=Date.now()&&Object.values(s.grants).some(g=>g.active);
+   if(expired){for(const g of Object.values(s.grants)){g.active=false;g.version++;}s.leases={};s.serverSeq++;this.save(s);this.broadcast(this.message(s,'permission.changed',{controlEpoch:s.controlEpoch,grant:null}));}
    if(this.enforceAnimations(s,Date.now())){this.save(s);this.broadcast(this.snapshotEvent(s));}
+   if(expired)this.pushState(s);
    const beforeObjects=JSON.stringify(s.objects),beforeRibbons=JSON.stringify(s.ribbons??{});const events:unknown[]=[];let changed=false;let ephemeral=false;let historyMove=false;let trayWrite:TrayRow|undefined;let trayHistory:{before:{data:string;water:number;paint:string};gesture?:string}|undefined;const restoredTrays:TrayRow[]=[];
    const client=()=>{if(identity.role!=='client')throw new Rejected('PERMISSION_DENIED');};
    const object=()=>{if(!Object.hasOwn(s!.objects,cmd.objectId))throw new Rejected('PERMISSION_DENIED');return s!.objects[cmd.objectId];};
@@ -132,7 +137,10 @@ export class RoomDurableObject extends AdmissionRoom {
      this.broadcast(this.message(s,'object.preview',{objectId:cmd.objectId,transform:cmd.transform,participantId:identity.participantId,fencingToken:cmd.fencingToken}));return;
     }
     case 'object.lock.acquire':{
-     object();if(identity.role==='client'&&s.leases[cmd.objectId]?.participantId!==identity.participantId){for(const g of Object.values(s.grants)){if(g.objectId===cmd.objectId&&g.active){this.stopAnimations(s,o=>o.id===cmd.objectId&&o.animation?.initiatedBy===g.participantId,Date.now());s=revokeGrant(s,connection,cmd.objectId,g.id) as SharedState;events.push(this.grantEvent(s,g.id));}}}
+     object();let stopped=false;if(identity.role==='client'&&s.leases[cmd.objectId]?.participantId!==identity.participantId){for(const g of Object.values(s.grants)){if(g.objectId===cmd.objectId&&g.active){stopped=this.stopAnimations(s,o=>o.id===cmd.objectId&&o.animation?.initiatedBy===g.participantId,Date.now())||stopped;s=revokeGrant(s,connection,cmd.objectId,g.id) as SharedState;events.push(this.grantEvent(s,g.id));}}}
+                                                                                                                                                 
+                                                                                 
+     if(stopped)events.push(this.message(s,'scene.patch',{sceneRevision:s.sceneRevision,upserts:[s.objects[cmd.objectId]],deletedIds:[]}));
      s=acquireLease(s,connection,cmd.objectId,cmd.actions,Date.now(),crypto.randomUUID(),cmd.grantId,cmd.grantVersion) as SharedState;
      s.leases[cmd.objectId].expiresAt=Math.min(s.leases[cmd.objectId].expiresAt,Date.now()+3000);events.push(this.lockEvent(s,cmd.objectId));break;
     }
@@ -226,7 +234,9 @@ export class RoomDurableObject extends AdmissionRoom {
     if(trayWrite&&trayHistory){const merge=trayHistory.gesture!==undefined&&committed.historyGesture===trayHistory.gesture&&(committed.historyCursor??0)>0;const step=merge?committed.historyCursor!:newStep(JSON.stringify(committed.objects));recordTrayStep(sql,step,trayHistory.before,trayWrite);if(trayHistory.gesture)committed.historyGesture=trayHistory.gesture;else delete committed.historyGesture;}
     this.save(committed);if(trayWrite)writeTray(sql,trayWrite);for(const tray of restoredTrays)writeTray(sql,tray);if(!ephemeral)this.ctx.storage.sql.exec('INSERT INTO operations VALUES(?,?,?,?,?)',identity.participantId,committed.sessionEpoch,cmd.operationId,JSON.stringify(cmd),JSON.stringify(ack));});
                                                                                     
-   for(const event of events)this.broadcast({...event as object,serverSeq:s.serverSeq,sessionEpoch:s.sessionEpoch});ws.send(JSON.stringify(ack));acked=true;await this.schedule(s);
+   for(const event of events)this.broadcast({...event as object,serverSeq:s.serverSeq,sessionEpoch:s.sessionEpoch});
+                                                                                                                                
+   this.pushState(s,ephemeral?ws:undefined);ws.send(JSON.stringify(ack));acked=true;await this.schedule(s);
   }catch(cause){
                                                                                                                                                  
    if(acked){console.error(JSON.stringify({event:'ws_post_ack_exception',type:typeof cmd?.type==='string'?cmd.type:null,name:cause instanceof Error?cause.name:typeof cause,message:(cause instanceof Error?cause.message:String(cause)).slice(0,200)}));return;}
@@ -326,7 +336,7 @@ export class RoomDurableObject extends AdmissionRoom {
    s.grants={};s.leases={};(s as SharedState).requests={};delete s.exportConsent;
    delete s.participants[p.participantId];if(s.waitingClient===p.participantId)delete s.waitingClient;delete s.invite;
    s.controlEpoch++;s.serverSeq++;s.lastActivity=Date.now();this.save(s);
-   this.broadcast({...this.message(s,'permission.changed',{controlEpoch:s.controlEpoch,grant:null}) as object,serverSeq:s.serverSeq,sessionEpoch:s.sessionEpoch});
+   this.broadcast({...this.message(s,'permission.changed',{controlEpoch:s.controlEpoch,grant:null}) as object,serverSeq:s.serverSeq,sessionEpoch:s.sessionEpoch});this.pushState(s);
    return {id:s.roomId};
   });
  }
@@ -348,7 +358,7 @@ export class RoomDurableObject extends AdmissionRoom {
  }
  async webSocketClose(ws:WebSocket){this.disconnect(ws);try{ws.close(1000,'CONNECTION_CLOSED');}catch{/* transport already closed */}}
  async webSocketError(ws:WebSocket){this.disconnect(ws);try{ws.close(1011,'CONNECTION_ERROR');}catch{}}
- private disconnect(ws:WebSocket){try{const a=ws.deserializeAttachment() as Attachment;const s=this.read();if(s.connections[a.identity.participantId]!==a.connectionId)return;delete s.connections[a.identity.participantId];this.stopAnimations(s,()=>true,Date.now());s.grants={};s.leases={};s.controlEpoch++;s.clientLiveUntil=clientPresence(s.clientLiveUntil,a.identity.role,'disconnect',Date.now());s.serverSeq++;this.save(s);this.broadcast(this.snapshotEvent(s));this.ctx.waitUntil(this.schedule(s));}catch{/* expired or closed room */}}
+ private disconnect(ws:WebSocket){try{const a=ws.deserializeAttachment() as Attachment;const s=this.read();if(s.connections[a.identity.participantId]!==a.connectionId)return;delete s.connections[a.identity.participantId];this.stopAnimations(s,()=>true,Date.now());s.grants={};s.leases={};s.controlEpoch++;s.clientLiveUntil=clientPresence(s.clientLiveUntil,a.identity.role,'disconnect',Date.now());s.serverSeq++;this.save(s);this.broadcast(this.snapshotEvent(s));this.pushState(s);this.ctx.waitUntil(this.schedule(s));}catch{/* expired or closed room */}}
 }
 
 

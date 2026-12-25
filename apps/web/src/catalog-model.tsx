@@ -16,7 +16,7 @@ function cloneMaterials(root:Group,style?:StylizedUniforms){root.traverse(node=>
 function disposeMaterials(root:Group){root.traverse(node=>{if(node instanceof SkinnedMesh)node.skeleton.dispose();if(!(node instanceof Mesh))return;for(const material of materialsOf(node))if(material.userData[OWNED_MATERIAL])material.dispose();});}
 function applyColorVariant(root:Group,variant:ColorVariant|undefined,original:LinearRgba|undefined){if(!variant)return;root.traverse(node=>{if(!(node instanceof Mesh))return;for(const material of materialsOf(node)){if(material.name!=='Skin'||!('color' in material))continue;const color=(material as Material & {color?:{set:(value:string)=>void;setRGB:(r:number,g:number,b:number)=>void;needsUpdate:boolean}}).color;if(!color)continue;if(variant==='orig'){if(!original)continue;color.setRGB(original[0],original[1],original[2]);}else color.set(colorVariantHex[variant]);material.needsUpdate=true;}});}
                                                                                                     
-export type ModelSize={height:number;radius:number};
+export type ModelSize={height:number;radius:number;                                                      width?:number;depth?:number};
 export function Model({assetId,assetVersion,roomId=null,onLoad,animation,clockOffset=0,retryToken=0,colorVariant}:{assetId:string;assetVersion?:string;roomId?:string|null;onLoad:(ok:boolean|undefined,reason?:AssetLoadFailure,size?:ModelSize)=>void;retryToken?:number;animation?:Animation;clockOffset?:number;colorVariant?:ColorVariant}){
  const asset=resolveAsset(assetId,assetVersion),[model,setModel]=useState<Group>();const {invalidate}=useThree();
  const url=asset?modelUrlFor(asset,roomId):undefined;
@@ -27,7 +27,7 @@ export function Model({assetId,assetVersion,roomId=null,onLoad,animation,clockOf
                                                                                                                                   
                                                                                                                     
    const {drawn,local:raw}=fitToTray(instance,wrapper,!!asset.sourcePack,asset.displaySize);
-   const size={height:drawn.y,radius:Math.max(drawn.x,drawn.z)/2};localHeight.current=Number.isFinite(raw.y)&&raw.y>0?raw.y:1;
+   const size={height:drawn.y,radius:Math.max(drawn.x,drawn.z)/2,width:drawn.x,depth:drawn.z};localHeight.current=Number.isFinite(raw.y)&&raw.y>0?raw.y:1;
    wrapper.animations=root.animations;setModel(wrapper);onLoad(true,undefined,Number.isFinite(size.height)&&size.height>0&&Number.isFinite(size.radius)&&size.radius>0?size:undefined);invalidate();
   }).catch((error:unknown)=>{if(active)onLoad(false,error instanceof AssetLoadError?error.reason:'ERROR');});
   return()=>{active=false;if(instance)disposeMaterials(instance);handle.release();};

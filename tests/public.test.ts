@@ -9,11 +9,11 @@ import {clone} from 'three/addons/utils/SkeletonUtils.js';
 import {Vector3} from 'three';
 import {modelBounds} from '../apps/web/src/model-size';
 describe('public catalog profile',()=>{
- it('has 270 CC0 objects, 16 garden dependencies, two project cloths and four current DEV_ONLY practice objects',()=>{
+ it('has 270 CC0 objects, 16 garden dependencies, 31 project objects and four current DEV_ONLY practice objects',()=>{
   expect(devAssets.filter(a=>a.provenance.license==='CC0-1.0')).toHaveLength(286);
-  expect(devAssets.filter(a=>a.provenance.license==='PROJECT-OWN').map(a=>a.id).sort()).toEqual(['CLT_LONG_CLOTH','CLT_SQUARE_CLOTH']);
+  expect(devAssets.filter(a=>a.provenance.license==='PROJECT-OWN').map(a=>a.id.split('_')[0]).reduce<Record<string,number>>((n,k)=>({...n,[k]:(n[k]??0)+1}),{})).toEqual({CLT:2,XM:9,HD:20});
   expect(devAssets.filter(a=>a.provenance.license==='DEV_ONLY')).toHaveLength(4);
-  expect(devAssets).toHaveLength(292);
+  expect(devAssets).toHaveLength(321);
  });
  it('can load every displayed asset and thumbnail without external files',()=>{
   for(const a of devAssets){expect(existsSync('apps/web/public'+a.url),a.id).toBe(true);expect(provenanceIssues(a),a.id).toEqual([]);expect(validAssetVersion(a.id,a.version)).toBe(true);

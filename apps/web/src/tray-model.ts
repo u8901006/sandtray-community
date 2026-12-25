@@ -55,19 +55,47 @@ const FLOOR_SINK_U8=12;
 export const BLUE_WALL_INSET=.25/CM_PER_UNIT;
                                                                    
 export const CIRCLE_SEGMENTS=72;
-                                                                                                                      
-export const BLUE_LIP_Y=-.002;
+                                                                                                                                         
+                                                                                                                                   
                                                                                                                                       
-                                                                                                                                                                
-                                                                                                        
+                                                                                        
+export const WALL_RISE_CM=3,WALL_RISE=WALL_RISE_CM/CM_PER_UNIT;
+                                                                                                                                                   
+export const RIM_TOP_Y=WALL_RISE+.11;
+                                                                                                                                   
+                                                                    
+export const EDGE_CLEAR_CM=.5,EDGE_SLOPE=1;
+                                                                                                                            
+export const BLUE_LIP_Y=WALL_RISE-.002;
+const capCache=new WeakMap<Uint8Array,{w:number;h:number;cap:Float32Array}>();
+                                                                                                                                       
+                                                                                                                                 
+                                                                                                                                   
+                                                                                               
+export function edgeCap(hm:Heightmap){
+ const {w,h,mask}=hm,hit=capCache.get(mask);if(hit&&hit.w===w&&hit.h===h)return hit.cap;
+ const d=new Float32Array(w*h),at=(i:number,j:number)=>i<0||j<0||i>=w||j>=h?0:d[j*w+i],D=Math.SQRT2;
+ for(let k=0;k<d.length;k++)d[k]=mask[k]?1e9:0;
+ for(let j=0;j<h;j++)for(let i=0;i<w;i++){const k=j*w+i;if(mask[k])d[k]=Math.min(d[k],at(i-1,j)+1,at(i,j-1)+1,at(i-1,j-1)+D,at(i+1,j-1)+D);}
+ for(let j=h-1;j>=0;j--)for(let i=w-1;i>=0;i--){const k=j*w+i;if(mask[k])d[k]=Math.min(d[k],at(i+1,j)+1,at(i,j+1)+1,at(i+1,j+1)+D,at(i-1,j+1)+D);}
+ const cap=new Float32Array(w*h),cmPerCell=hm.sizeCm.w/w;
+ for(let k=0;k<cap.length;k++)if(mask[k])cap[k]=(WALL_RISE_CM-EDGE_CLEAR_CM+(d[k]-1)*cmPerCell*EDGE_SLOPE)/CM_PER_UNIT;
+ capCache.set(mask,{w,h,cap});return cap;
+}
+                                                                                                                                      
+                                                                                                                                        
+                                                                                                                                      
+                                                                                                                                     
+                                                                                                                                      
+                                           
 export function sandHeightsY(hm:Heightmap,out=new Float32Array(hm.data.length)){
  const s=surfaceU8(hm.depthCm),{w,h,data,mask}=hm,n=data.length,unit=(hm.depthCm+3)/255/CM_PER_UNIT,bottom=-hm.depthCm/CM_PER_UNIT-SAND_SINK;
                                                                                                                             
- let v=new Float32Array(n),m=new Float32Array(n),tv=new Float32Array(n),tm=new Float32Array(n),flat=true;
- for(let k=0;k<n;k++)if(mask[k]){const d=data[k]-s;m[k]=1;if(d>0){v[k]=d*MOUND_DISPLAY_SCALE*unit;flat=false;}}
+ let v=new Float32Array(n),m=new Float32Array(n),tv=new Float32Array(n),tm=new Float32Array(n),flat=true;const cap=edgeCap(hm);
+ for(let k=0;k<n;k++)if(mask[k]){const d=data[k]-s;m[k]=1;if(d>0){v[k]=Math.min(d*MOUND_DISPLAY_SCALE*unit,cap[k]);flat=false;}}
  if(!flat)for(let pass=0;pass<DUNE_BLUR_PASSES;pass++){
   blurPass(v,tv,w,h,DUNE_BLUR_RADIUS,true);blurPass(m,tm,w,h,DUNE_BLUR_RADIUS,true);blurPass(tv,v,w,h,DUNE_BLUR_RADIUS,false);blurPass(tm,m,w,h,DUNE_BLUR_RADIUS,false);
-  for(let k=0;k<n;k++){v[k]=mask[k]&&m[k]>0?v[k]/m[k]:0;m[k]=mask[k];}
+  for(let k=0;k<n;k++){v[k]=mask[k]&&m[k]>0?Math.min(v[k]/m[k],cap[k]):0;m[k]=mask[k];}
  }
                                                                                                                                          
                                                                                                                                       
@@ -75,6 +103,10 @@ export function sandHeightsY(hm:Heightmap,out=new Float32Array(hm.data.length)){
                                                                                                                                        
                                                                                                         
  for(let k=0;k<n;k++){const y=v[k]+Math.min(data[k]-s,0)*unit;out[k]=!mask[k]?0:data[k]<FLOOR_SINK_U8?y-SAND_SINK*Math.max(0,1-v[k]/FLOOR_SKIRT)*(1-data[k]/FLOOR_SINK_U8):y;}
+ if(!flat){const top=(WALL_RISE_CM-EDGE_CLEAR_CM)/CM_PER_UNIT;
+  for(let j=0;j<h;j++)for(let i=0;i<w;i++){const k=j*w+i;if(mask[k])continue;let best=0;
+   for(let b=Math.max(0,j-1);b<=Math.min(h-1,j+1);b++)for(let a=Math.max(0,i-1);a<=Math.min(w-1,i+1);a++){const q=b*w+a;if(mask[q]&&out[q]>best)best=out[q];}
+   out[k]=Math.min(best,top);}}
  return out;
 }
                                                                                                                                          
@@ -128,13 +160,23 @@ function cached(hm:Heightmap){
  const next={data:hm.data.slice(),heights:sandHeightsY(hm),xz:hit&&hit.xz.length===hm.data.length*2?hit.xz:sandVerticesXZ(hm)};heightCache.set(hm,next);return next;
 }
                                                                                                                                       
-                                                                                                                                    
-                                 
+                                             
+export function ontoSand(config:TrayConfig,x:number,z:number):[number,number]{
+ if(insideBlueWallPolygon(config,x,z))return [x,z];
+ let lo=0,hi=1;for(let n=0;n<40;n++){const t=(lo+hi)/2;if(insideBlueWallPolygon(config,x*t,z*t))lo=t;else hi=t;}
+ return [x*lo,z*lo];
+}
+                                                                                                                                     
+                                                                                                                 
+                                                                                                                                        
+                                                                                                                                     
+                                                                                                                                       
+                                                                                                                                      
+                                      
 export function surfaceY(hm:Heightmap,x:number,z:number){
+ [x,z]=ontoSand(configOf(hm),x,z);
  const {heights:y,xz}=cached(hm),{w,h}=hm,floor=-hm.depthCm/CM_PER_UNIT;
-                                                                                                                                
-                                                                                                            
- const behind=!insideBlueWallPolygon(configOf(hm),x,z),seen=(sand:number)=>behind?Math.max(sand,BLUE_LIP_Y):Math.max(sand,floor);
+ const seen=(sand:number)=>Math.max(sand,floor);
  const gx=(x/(hm.sizeCm.w/CM_PER_UNIT)+.5)*w-.5,gz=(z/(hm.sizeCm.h/CM_PER_UNIT)+.5)*h-.5;
  const tri=(p:number,q:number,r:number)=>{
   const [x1,z1,x2,z2,x3,z3]=[xz[p*2],xz[p*2+1],xz[q*2],xz[q*2+1],xz[r*2],xz[r*2+1]],det=(z2-z3)*(x1-x3)+(x3-x2)*(z1-z3);if(Math.abs(det)<1e-12)return undefined;
@@ -154,8 +196,8 @@ export function surfaceY(hm:Heightmap,x:number,z:number){
  for(let j=Math.max(0,cj-2);j<=Math.min(h-2,cj+2);j++)for(let i=Math.max(0,ci-2);i<=Math.min(w-2,ci+2);i++){
   const a=j*w+i;if(!quadHasSand(hm,a))continue;if(facesUp(xz,a,a+w,a+1))closest(a,a+w,a+1);if(facesUp(xz,a+1,a+w,a+w+1))closest(a+1,a+w,a+w+1);
  }
- if(best<=SLIVER&&!behind)return seen(near);                                                
- return behind?BLUE_LIP_Y:0;                                                                                          
+ if(best<=SLIVER)return seen(near);
+ return 0;                                            
 }
                                                                                             
 const SLIVER=.015/CM_PER_UNIT;

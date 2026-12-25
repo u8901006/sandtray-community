@@ -7,7 +7,7 @@ vi.mock('../apps/worker/src/auth',()=>({authenticate:vi.fn()}));
                                   
 const gated=['/imported-assets/animals-v1/USR_ANIMAL_panda.glb','/imported-assets/megakits-v1/thumbs/a.png','/dev-assets/rock.glb','/environments/garden-v3/garden-ambience.wav','/room','/favicon.ico','/_headers',
  '/assets/..%2Fimported-assets%2Fx.glb','/assets/%2e%2e/x','/assets/.hidden','/assets/a/b.js','/assets/','/Index.html','/index.html/x','//imported-assets/x.glb'];
-const shell=['/','/index.html','/assets/index-Bq-mHQGH.js','/assets/index-D4x_9a.css'];
+const shell=['/','/index.html','/assets/index-Bq-mHQGH.js','/assets/index-D4x_9a.css','/assets/zh-Hans-I5Wu44Fi.json'];
 function env(mode:'staging'|'production'|undefined){
  const fetch=vi.fn(async(request:Request)=>new Response('body',{headers:{'Content-Type':new URL(request.url).pathname.endsWith('/')?'text/html':'model/gltf-binary','Cache-Control':'public, max-age=31536000'}}));
  return {env:{DEPLOY_ENV:mode,ASSETS:{fetch}} as unknown as Env,fetch};

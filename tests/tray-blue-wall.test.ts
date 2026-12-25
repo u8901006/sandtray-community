@@ -1,7 +1,7 @@
 import {describe,it,expect} from 'vitest';
 import {Mesh,MeshBasicMaterial,DoubleSide,Raycaster,Vector3,type BufferGeometry} from 'three';
 import {createShell,createWater,trayOutline,BLUE_WALL_INSET} from '../apps/web/src/sandtray-surface';
-import {traySize,TrayModel,insideBlueWall} from '../apps/web/src/tray-model';
+import {traySize,TrayModel,insideBlueWall,WALL_RISE} from '../apps/web/src/tray-model';
 import {STANDARD_TRAY_CONFIG,type TrayConfig} from '../packages/protocol/src/index';
                                                                                                                                        
                                                                                                                                    
@@ -13,17 +13,18 @@ function inside(poly:[number,number][],x:number,z:number){let c=false;for(let i=
 function distance(poly:[number,number][],x:number,z:number){let best=Infinity;for(let i=0,j=poly.length-1;i<poly.length;j=i++){const [ax,az]=poly[j],[bx,bz]=poly[i],dx=bx-ax,dz=bz-az,t=Math.max(0,Math.min(1,((x-ax)*dx+(z-az)*dz)/(dx*dx+dz*dz)));best=Math.min(best,Math.hypot(x-ax-t*dx,z-az-t*dz));}return best;}
 
 describe('dug edge shows the blue inside, not the wood shell',()=>{
- for(const config of trays)it(`${config.shape} ${config.w}x${config.h}x${config.depth}: no wood below the sand surface in front of or on the blue wall`,()=>{
+ for(const config of trays)it(`${config.shape} ${config.w}x${config.h}x${config.depth}: no wood below the blue wall's top in front of or on the blue wall`,()=>{
   const shell=createShell(config),depth=traySize(config).depth;
   try{
    const blue=vertices(shell.strip),wall=blue.filter(([,y])=>Math.abs(y+depth)<1e-6).map(([x,,z]):[number,number]=>[x,z]);
-                                                                                                      
-   expect(Math.min(...blue.map(v=>v[1]))).toBeCloseTo(-depth,6);expect(Math.max(...blue.map(v=>v[1]))).toBeCloseTo(0,6);
+                                                                                                                               
+                                                          
+   expect(Math.min(...blue.map(v=>v[1]))).toBeCloseTo(-depth,6);expect(Math.max(...blue.map(v=>v[1]))).toBeCloseTo(WALL_RISE,6);expect(WALL_RISE).toBeCloseTo(3/7.2,9);
    expect(wall.length).toBe(blue.length/2);
    const offending:string[]=[];
    for(const [name,geometry] of [['rim',shell.rim],['walls',shell.walls]] as const)
     for(const [x,y,z] of vertices(geometry))
-     if(y<-1e-6&&y>-depth&&(inside(wall,x,z)||distance(wall,x,z)<MARGIN))offending.push(`${name} (${x.toFixed(3)}, ${y.toFixed(3)}, ${z.toFixed(3)})`);
+     if(y<WALL_RISE-1e-6&&y>-depth&&(inside(wall,x,z)||distance(wall,x,z)<MARGIN))offending.push(`${name} (${x.toFixed(3)}, ${y.toFixed(3)}, ${z.toFixed(3)})`);
    expect(offending.slice(0,5)).toEqual([]);
   }finally{shell.dispose();}
  });
@@ -47,8 +48,8 @@ describe('looking at a dug edge: the blue inside is what the eye meets',()=>{
    const outline=trayOutline(config),n=outline.length;let side=0,top=0;
    for(let k=0;k<n;k++)for(const t of [.25,.5,.75]){
     const [ax,az]=outline[k],[bx,bz]=outline[(k+1)%n],x=ax+(bx-ax)*t,z=az+(bz-az)*t;
-                                                                                                                           
-    for(const y of [-.05,-depth/2,-depth+.05]){expect(first(new Vector3(0,y,0),new Vector3(x,0,z))).toBe('strip');side++;}
+                                                                                                                                                           
+    for(const y of [WALL_RISE-.02,WALL_RISE/2,-.05,-depth/2,-depth+.05]){expect(first(new Vector3(0,y,0),new Vector3(x,0,z))).toBe('strip');side++;}
                                                                                                                      
                                                                                                                                            
     let nx=-(bz-az),nz=bx-ax;const nl=Math.hypot(nx,nz);nx/=nl;nz/=nl;if(nx*x+nz*z>0){nx=-nx;nz=-nz;}

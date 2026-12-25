@@ -1,5 +1,6 @@
 import {test,expect,type Page} from '@playwright/test';
 import {roomContext} from './open-panels';
+import {budget} from './budget';
 const origin='http://127.0.0.1:8788';
                                                                                     
                                                                              
@@ -19,7 +20,7 @@ async function room(request:any,playwright:any,browser:any,nickname:string){
  return {id,cc,tc,clientApi};
 }
 test('看這件 moves only the seat that pressed it: the other seat\'s camera and the server tray stay as they were',async({request,playwright,browser})=>{
- test.setTimeout(90000);const {id,cc,tc,clientApi}=await room(request,playwright,browser,'看這件虛構');
+ test.setTimeout(budget(90000));const {id,cc,tc,clientApi}=await room(request,playwright,browser,'看這件虛構');
  try{
   const c=await cc.newPage(),t=await tc.newPage();
   for(const p of [c,t]){await p.goto(`/?room=${id}`);await expect(p.locator('.session')).toContainText('已連線');}

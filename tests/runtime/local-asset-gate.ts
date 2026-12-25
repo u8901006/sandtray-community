@@ -24,3 +24,9 @@ export function missingLocalAssetsReason(assetPaths:Iterable<string>,description
  for(const assetPath of assetPaths){const reason=missingLocalAssetReason(assetPath,description+' ('+assetPath+')',value);if(reason)return reason;}
  return undefined;
 }
+                                                                                                                                 
+                                                                                                                              
+export function requireLocalAssets(ctx:{skip:(note?:string)=>void},assetPaths:Iterable<string>,description:string):void{
+ const reason=missingLocalAssetsReason(assetPaths,description);
+ if(reason){console.warn(reason);ctx.skip(reason);}
+}

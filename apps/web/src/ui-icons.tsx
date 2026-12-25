@@ -27,4 +27,8 @@ export function ScopeIcon(){return <svg {...box}><path d="M3 11l13-5 1.6 4.2-13 
 export function TunnelIcon(){return <svg {...box}><path d="M2 19h5M17 19h5"/><path d="M6 19v-5a6 6 0 0 1 12 0v5"/><path d="M9.5 19v-4a2.5 2.5 0 0 1 5 0v4"/></svg>;}
                                                        
 export function RibbonIcon(){return <svg {...box}><circle cx="5" cy="16" r="2.5"/><circle cx="19" cy="16" r="2.5"/><path d="M7 14.5C9 6 15 6 17 14.5"/><path d="M12 8.2l-2 -3.2M12 8.2l2 -3.2"/></svg>;}
+                                        
+export function WalkIcon(){return <svg {...box}><circle cx="12" cy="5" r="2.2"/><path d="M12 7.5v6M9 10.5h6M12 13.5l-2.5 4M12 13.5l2.5 4"/><path d="M2 21c4-3.5 6-3.5 10-3.5s6 0 10 3.5"/></svg>;}
+                                            
+export function CabinetIcon(){return <svg {...box}><rect x="3.5" y="3" width="17" height="18" rx="1.8"/><path d="M6.5 11V8a2.2 2.2 0 0 1 4.4 0v3zM13.1 11V8a2.2 2.2 0 0 1 4.4 0v3zM3.5 14h17M12 14v7M9 17.5h.01M15 17.5h.01"/></svg>;}
 export function DetailIcon(){return <svg {...box}><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/><path d="M11 8.5v5M8.5 11h5"/></svg>;}

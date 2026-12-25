@@ -243,9 +243,18 @@ export function offersWsSubprotocol(headers: Headers) { return (headers.get('Sec
 export function hasV2Capability(headers: Headers) { return headers.get(PROTOCOL_CAPABILITY_HEADER) === PROTOCOL_CAPABILITY || offersWsSubprotocol(headers); }
 export const errorCodes = ['UNAUTHENTICATED','ROOM_FULL','ROOM_CLOSED','PERMISSION_DENIED','GRANT_EXPIRED','STALE_EPOCH','LOCKED','STALE_FENCE','REVISION_CONFLICT','INVALID_PAYLOAD','RATE_LIMITED','SAVE_FAILED'] as const;
 const out = <T extends z.ZodRawShape>(type: string, shape: T) => z.strictObject({protocolVersion: z.literal(1), type: z.literal(type), sessionEpoch: counter, serverSeq: counter, ...shape});
+                                                                                                                                    
+const roomStateGrant = z.strictObject({id, objectId: id, participantId: id, actions: z.array(actionSchema), version: counter, sessionEpoch: counter, expiresAt: z.number(), active: z.boolean()});
+const roomStateLease = z.strictObject({id, participantId: id, fence: counter, expiresAt: z.number(), sessionEpoch: counter, controlEpoch: counter});
+const roomStateRequest = z.strictObject({objectId: id, participantId: id, actions: z.array(actionSchema), expiresAt: z.number()});
+export const roomStateSchema = z.strictObject({retentionMode: z.string(), policyVersion: z.string(), roomId: id, sceneId: id, role: z.enum(['client','therapist']), participantId: id,
+  admitted: z.boolean(), waitingClient: id.optional(), sessionEpoch: counter, controlEpoch: counter, serverSeq: counter, serverNow: z.number(),
+  grants: z.record(z.string(), roomStateGrant).optional(), leases: z.record(z.string(), roomStateLease).optional(), requests: z.record(z.string(), roomStateRequest).optional(),
+  exportConsent: z.strictObject({version: z.string(), epoch: counter, formats: z.array(z.string())}).optional(), peerOnline: z.boolean().optional()});
 const member = z.strictObject({participantId: id, role: z.enum(['client','therapist']), online: z.boolean()});
 export const outboundSchemas = {
   'room.snapshot': out('room.snapshot', {snapshotPath: z.string().regex(/^\/api\/rooms\/[A-Za-z0-9_-]+\/snapshot$/), controlEpoch: counter}),
+  'room.state': out('room.state', {sceneRevision: counter, state: roomStateSchema}),
   'presence.changed': out('presence.changed', {participants: z.array(member).max(2)}),
                                                                                                                                  
   'operation.ack': out('operation.ack', {operationId: id, sceneRevision: counter, objectRevision: counter.optional(), serverMs: z.number().int().nonnegative().optional()}),

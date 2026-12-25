@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "sourceCommit": "4d35ad1fcfc6568eee7bb697ba54c945e0fc464d",
-  "profileSha256": "b384b52b186775f11d2059f5f2305243b7230b4747308d70b0e1203b0825643d",
+  "sourceCommit": "604a4973bb6eed0ef8cefb02da64a316609cb6f3",
+  "profileSha256": "9c5e157f8ce3dc21a3e886793919e77927b26fbccf96c9d4d8ede2a7a00aefdc",
   "license": "AGPL-3.0-only",
   "assets": [
     {
@@ -2331,6 +2331,238 @@
       "sha256": "51cbd64080c315472b5fcbcc9bc81e6a3cd5a6aaa2d40e9cb884e16cb7b481d8",
       "bytes": 221340,
       "sourcePack": "本專案程序化建模"
+    },
+    {
+      "id": "XM_SANTA",
+      "url": "/imported-assets/christmas-v1/XM_SANTA-1def3bd4056d0301.glb",
+      "thumbnail": "/imported-assets/christmas-v1/XM_SANTA-470a0238da79f36f.png",
+      "sha256": "1def3bd4056d03013bfcfb777f0d07c3f6a492d8e9165fd43608cbf63477ccfe",
+      "bytes": 811960,
+      "sourcePack": "聖誕節慶精緻系列"
+    },
+    {
+      "id": "XM_REINDEER",
+      "url": "/imported-assets/christmas-v1/XM_REINDEER-b9b9e3037b743105.glb",
+      "thumbnail": "/imported-assets/christmas-v1/XM_REINDEER-4c9e3199041bb795.png",
+      "sha256": "b9b9e3037b74310534c5aee436a24a902cea1ee1026f9ea4a5624f1880393a23",
+      "bytes": 644272,
+      "sourcePack": "聖誕節慶精緻系列"
+    },
+    {
+      "id": "XM_SLEIGH",
+      "url": "/imported-assets/christmas-v1/XM_SLEIGH-63c668f4d42a2afa.glb",
+      "thumbnail": "/imported-assets/christmas-v1/XM_SLEIGH-da1a5e868c2d8cfa.png",
+      "sha256": "63c668f4d42a2afa50b0a09cd197d738d5982e7c3f143ec91d5a0834462a39ba",
+      "bytes": 837636,
+      "sourcePack": "聖誕節慶精緻系列"
+    },
+    {
+      "id": "XM_FIREPLACE",
+      "url": "/imported-assets/christmas-v1/XM_FIREPLACE-376c11442afa3b26.glb",
+      "thumbnail": "/imported-assets/christmas-v1/XM_FIREPLACE-42e614cf5e9dc8d9.png",
+      "sha256": "376c11442afa3b26eaa6b04ea52a06708b5585acc8e276962d20556ff60c97f5",
+      "bytes": 1162088,
+      "sourcePack": "聖誕節慶精緻系列"
+    },
+    {
+      "id": "XM_SNOWGLOBE",
+      "url": "/imported-assets/christmas-v1/XM_SNOWGLOBE-623bab82eff17d7f.glb",
+      "thumbnail": "/imported-assets/christmas-v1/XM_SNOWGLOBE-258a2a3c778b4c4e.png",
+      "sha256": "623bab82eff17d7fc519b34427a30412a13e77a9bd27412a47543058ac71293f",
+      "bytes": 833372,
+      "sourcePack": "聖誕節慶精緻系列"
+    },
+    {
+      "id": "XM_NUTCRACKER",
+      "url": "/imported-assets/christmas-v1/XM_NUTCRACKER-68811e86bbb795c9.glb",
+      "thumbnail": "/imported-assets/christmas-v1/XM_NUTCRACKER-6cc889ffd6947263.png",
+      "sha256": "68811e86bbb795c98ed5f9b74e08f31c36f765ea0f5a8e6339e294f11719a706",
+      "bytes": 865524,
+      "sourcePack": "聖誕節慶精緻系列"
+    },
+    {
+      "id": "XM_NATIVITY",
+      "url": "/imported-assets/christmas-v1/XM_NATIVITY-108505fe32298a38.glb",
+      "thumbnail": "/imported-assets/christmas-v1/XM_NATIVITY-f001655381fe188c.png",
+      "sha256": "108505fe32298a38932fb90121252136ac9b857f19350339713e87cfef9ef0a6",
+      "bytes": 1167880,
+      "sourcePack": "聖誕節慶精緻系列"
+    },
+    {
+      "id": "XM_POINSETTIA",
+      "url": "/imported-assets/christmas-v1/XM_POINSETTIA-c8f5f4edad7dda43.glb",
+      "thumbnail": "/imported-assets/christmas-v1/XM_POINSETTIA-72d30b4a1c106113.png",
+      "sha256": "c8f5f4edad7dda4395ba67baf8e68924377be56a9a0c31cc59033a9ae4c6716b",
+      "bytes": 1093888,
+      "sourcePack": "聖誕節慶精緻系列"
+    },
+    {
+      "id": "XM_STOCKING",
+      "url": "/imported-assets/christmas-v1/XM_STOCKING-2ff886371d37042d.glb",
+      "thumbnail": "/imported-assets/christmas-v1/XM_STOCKING-01b4700b9e948590.png",
+      "sha256": "2ff886371d37042d3b7bfc37140d021644707b82582c8dde913defaba3b313bb",
+      "bytes": 534208,
+      "sourcePack": "聖誕節慶精緻系列"
+    },
+    {
+      "id": "HD_LION",
+      "url": "/imported-assets/holidays-v1/HD_LION-0a2dbff722f97bf9.glb",
+      "thumbnail": "/imported-assets/holidays-v1/HD_LION-f89884faa9163ddc.png",
+      "sha256": "0a2dbff722f97bf9e80655857a082454e525a63b4cac88137832460ff287f0a4",
+      "bytes": 735664,
+      "sourcePack": "台美節日精緻系列"
+    },
+    {
+      "id": "HD_FIRECRACKER",
+      "url": "/imported-assets/holidays-v1/HD_FIRECRACKER-839317be27ba5d38.glb",
+      "thumbnail": "/imported-assets/holidays-v1/HD_FIRECRACKER-fe048f935dc7bb3d.png",
+      "sha256": "839317be27ba5d381d06e796419cc4182f122dfb0502b7857e741a796bfe9549",
+      "bytes": 558432,
+      "sourcePack": "台美節日精緻系列"
+    },
+    {
+      "id": "HD_REDPACKET",
+      "url": "/imported-assets/holidays-v1/HD_REDPACKET-e2d7dc08e45b7c2d.glb",
+      "thumbnail": "/imported-assets/holidays-v1/HD_REDPACKET-cf4dee0b02e1c262.png",
+      "sha256": "e2d7dc08e45b7c2d937a9db7af91cc3c8f3825b2cbbb16a197cf876ff72bd26e",
+      "bytes": 342124,
+      "sourcePack": "台美節日精緻系列"
+    },
+    {
+      "id": "HD_SKYLANTERN",
+      "url": "/imported-assets/holidays-v1/HD_SKYLANTERN-b5de3df33bb449bb.glb",
+      "thumbnail": "/imported-assets/holidays-v1/HD_SKYLANTERN-3f15741108202729.png",
+      "sha256": "b5de3df33bb449bb5cc9c93ac06177ca97224c61947543e07f12b4d2564970a2",
+      "bytes": 399752,
+      "sourcePack": "台美節日精緻系列"
+    },
+    {
+      "id": "HD_TANGYUAN",
+      "url": "/imported-assets/holidays-v1/HD_TANGYUAN-bf33ecdbf9462237.glb",
+      "thumbnail": "/imported-assets/holidays-v1/HD_TANGYUAN-71438ef56673548d.png",
+      "sha256": "bf33ecdbf9462237ea0c1267b7161b5c250b1c6a5bed87bf445d2ceffacf3745",
+      "bytes": 464548,
+      "sourcePack": "台美節日精緻系列"
+    },
+    {
+      "id": "HD_TOMB",
+      "url": "/imported-assets/holidays-v1/HD_TOMB-0543d48c124b189d.glb",
+      "thumbnail": "/imported-assets/holidays-v1/HD_TOMB-36b6f1cc693bff2d.png",
+      "sha256": "0543d48c124b189d12cc36ddae832bc9663545ffcaf53c397d20ded39e2ea458",
+      "bytes": 1133488,
+      "sourcePack": "台美節日精緻系列"
+    },
+    {
+      "id": "HD_DRAGONBOAT",
+      "url": "/imported-assets/holidays-v1/HD_DRAGONBOAT-24223281bbc6fa9b.glb",
+      "thumbnail": "/imported-assets/holidays-v1/HD_DRAGONBOAT-ea94d8841bba269a.png",
+      "sha256": "24223281bbc6fa9bf9c0c4112069df9366714401692f6d7e124d469f3b374dc1",
+      "bytes": 617344,
+      "sourcePack": "台美節日精緻系列"
+    },
+    {
+      "id": "HD_MAGPIE",
+      "url": "/imported-assets/holidays-v1/HD_MAGPIE-acafd6ca5d09ae35.glb",
+      "thumbnail": "/imported-assets/holidays-v1/HD_MAGPIE-0d21c8cbd9c65226.png",
+      "sha256": "acafd6ca5d09ae356f912d89e94e5a1f340cb8f2f5d551136eff4cd739797aec",
+      "bytes": 956876,
+      "sourcePack": "台美節日精緻系列"
+    },
+    {
+      "id": "HD_PUDU",
+      "url": "/imported-assets/holidays-v1/HD_PUDU-7ac941a491a7ee85.glb",
+      "thumbnail": "/imported-assets/holidays-v1/HD_PUDU-ea1be401c42900dc.png",
+      "sha256": "7ac941a491a7ee856f648c31821b3a2129f697200bea990947368c3fd0fdc00e",
+      "bytes": 922568,
+      "sourcePack": "台美節日精緻系列"
+    },
+    {
+      "id": "HD_MOONCAKE",
+      "url": "/imported-assets/holidays-v1/HD_MOONCAKE-e7fa7bfeceb84691.glb",
+      "thumbnail": "/imported-assets/holidays-v1/HD_MOONCAKE-a370b372ab283069.png",
+      "sha256": "e7fa7bfeceb84691b79facc78c9fd336a328e57366e96e6c0531ab42c176c208",
+      "bytes": 651500,
+      "sourcePack": "台美節日精緻系列"
+    },
+    {
+      "id": "HD_DOUBLETEN",
+      "url": "/imported-assets/holidays-v1/HD_DOUBLETEN-b9c8a122377a442f.glb",
+      "thumbnail": "/imported-assets/holidays-v1/HD_DOUBLETEN-244d4e7502c3f12e.png",
+      "sha256": "b9c8a122377a442f123aa6567edd4f1429a358b07d6c0274697e3ce8794efb61",
+      "bytes": 1083512,
+      "sourcePack": "台美節日精緻系列"
+    },
+    {
+      "id": "HD_FIREWORK",
+      "url": "/imported-assets/holidays-v1/HD_FIREWORK-6a384605b7b536b9.glb",
+      "thumbnail": "/imported-assets/holidays-v1/HD_FIREWORK-5563590eabd8149a.png",
+      "sha256": "6a384605b7b536b9dd0d55d664ebb8406f7d38506b6baf5144f344b63a187951",
+      "bytes": 721136,
+      "sourcePack": "台美節日精緻系列"
+    },
+    {
+      "id": "HD_CARNATION",
+      "url": "/imported-assets/holidays-v1/HD_CARNATION-845ce32ae03a299c.glb",
+      "thumbnail": "/imported-assets/holidays-v1/HD_CARNATION-8ba1d10bf0cbf658.png",
+      "sha256": "845ce32ae03a299c5247e1482ac49d9078e4f3711ce60f190b96feac9445a159",
+      "bytes": 935560,
+      "sourcePack": "台美節日精緻系列"
+    },
+    {
+      "id": "HD_PUMPKIN",
+      "url": "/imported-assets/holidays-v1/HD_PUMPKIN-52caca7aaee8c371.glb",
+      "thumbnail": "/imported-assets/holidays-v1/HD_PUMPKIN-c783731150fa4f6c.png",
+      "sha256": "52caca7aaee8c3714c82def7b6378ec5bb96aacda07e3299fa5c127e097b42aa",
+      "bytes": 440744,
+      "sourcePack": "台美節日精緻系列"
+    },
+    {
+      "id": "HD_TURKEY",
+      "url": "/imported-assets/holidays-v1/HD_TURKEY-091d2a792092e2c3.glb",
+      "thumbnail": "/imported-assets/holidays-v1/HD_TURKEY-f755c31018979d4d.png",
+      "sha256": "091d2a792092e2c39b4a8ede6d7371038cc1aff75ae80b3715dc5756bc75b969",
+      "bytes": 863080,
+      "sourcePack": "台美節日精緻系列"
+    },
+    {
+      "id": "HD_HORN",
+      "url": "/imported-assets/holidays-v1/HD_HORN-70d438e190ec284c.glb",
+      "thumbnail": "/imported-assets/holidays-v1/HD_HORN-d5ec4844b075d4e9.png",
+      "sha256": "70d438e190ec284cbc2c672faf57ff1a3d8d39e7a735792d92ea6e2a8cc8f831",
+      "bytes": 948040,
+      "sourcePack": "台美節日精緻系列"
+    },
+    {
+      "id": "HD_EASTER",
+      "url": "/imported-assets/holidays-v1/HD_EASTER-6a4b4af39af61e9d.glb",
+      "thumbnail": "/imported-assets/holidays-v1/HD_EASTER-af5b66a95b3fecd1.png",
+      "sha256": "6a4b4af39af61e9de110b75204347b15568a429af6fb2d6c2b22020832ecc6c7",
+      "bytes": 997888,
+      "sourcePack": "台美節日精緻系列"
+    },
+    {
+      "id": "HD_VALENTINE",
+      "url": "/imported-assets/holidays-v1/HD_VALENTINE-451d768a7c678760.glb",
+      "thumbnail": "/imported-assets/holidays-v1/HD_VALENTINE-352080942a66515c.png",
+      "sha256": "451d768a7c6787606aab716c92a534e7daaa297f016f41fa5c7e41aaa5506e7b",
+      "bytes": 970032,
+      "sourcePack": "台美節日精緻系列"
+    },
+    {
+      "id": "HD_STPATRICK",
+      "url": "/imported-assets/holidays-v1/HD_STPATRICK-a4705f28a46409cf.glb",
+      "thumbnail": "/imported-assets/holidays-v1/HD_STPATRICK-8904b4afaf5a6578.png",
+      "sha256": "a4705f28a46409cf17c7d1b62e77df272ac7ef22d779b2d08cbc5c37fcb5c84d",
+      "bytes": 804280,
+      "sourcePack": "台美節日精緻系列"
+    },
+    {
+      "id": "HD_LIBERTY",
+      "url": "/imported-assets/holidays-v1/HD_LIBERTY-e07f15faa5b27753.glb",
+      "thumbnail": "/imported-assets/holidays-v1/HD_LIBERTY-46883ffe6dd10cfe.png",
+      "sha256": "e07f15faa5b2775352e326c7577c447649f72d83ab860c520b69140d2d357f49",
+      "bytes": 2583932,
+      "sourcePack": "台美節日精緻系列"
     }
   ],
   "files": [
@@ -2362,67 +2594,127 @@
       "path": ".npmrc",
       "bytes": 69,
       "sha256": "f1262fd0a5247e31ac63c01cd886ad5443162e05d53c87ed0219c0a9e5f682fd",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": ".nvmrc",
       "bytes": 8,
       "sha256": "a0e27aeeac42d6102f4ff2bce40d8fb011c07e5cb28eff3c9d77e68df29e5dd6",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/index.html",
       "bytes": 306,
       "sha256": "9f716561557aa2563a5ddae431609afee287e070d724733cf9a63c5cea83e27f",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/package.json",
       "bytes": 73,
       "sha256": "f169a07fdb0a6360463551f9ba111f031caefd8745f53a49714c90c5c6b4b4ef",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/public/_headers",
       "bytes": 270,
       "sha256": "0daa91be0bf28784e53fca17c3f1839b8f018de021d54b2feb00943321896e49",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/public/.assetsignore",
       "bytes": 231,
       "sha256": "12bc69121ab5b3eabd49ab95769702cdcdb5bb40c260bae542b556f5460c7cb4",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/public/dev-assets/arch.glb",
       "bytes": 4356,
       "sha256": "7305839eb9b00d3fd1b82239c1cbfadf90014562968d642741f8faeedb27f4d8",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/public/dev-assets/house.glb",
       "bytes": 2744,
       "sha256": "25840cc2266deb55b5ce72bb48a0d9fb75c7b2f4d7dc517061303473d438b1c2",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/public/dev-assets/puppet-v1.glb",
       "bytes": 3572,
       "sha256": "c26836d696c0cf2063f77a62d4de89b3a23c512fd2cdc128c66726bb53c84c53",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/public/dev-assets/puppet-v2.glb",
       "bytes": 4064,
       "sha256": "5b043c52fb0c730b81cd7f9663509844008295e8b499c54dd71678a3b1ee92ac",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/public/dev-assets/rock.glb",
       "bytes": 6556,
       "sha256": "303198b9d61088870c498f0be405979f32cabdfe6663e932dae1f19804806b4d",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "apps/web/public/environments/display-room-v1/card.webp",
+      "bytes": 18934,
+      "sha256": "0d8443343f912f5801f62793871cc90901603478357991282515c6dd96bc112d",
+      "origin": "public-tree-screenshot"
+    },
+    {
+      "path": "apps/web/public/environments/display-room-v1/garden.webp",
+      "bytes": 3988,
+      "sha256": "ee9c131966edc7cc5c80748241afbf50635620f73d3a86ad6ec0c8ce9770a79e",
+      "origin": "pinned-room-input"
+    },
+    {
+      "path": "apps/web/public/environments/display-room-v1/light-cabinet.webp",
+      "bytes": 418266,
+      "sha256": "c6bf7ac19d2f540d492fda1b9de3c334fb7f5e66e12952d258dfda24ec160339",
+      "origin": "pinned-room-input"
+    },
+    {
+      "path": "apps/web/public/environments/display-room-v1/light-room.webp",
+      "bytes": 274724,
+      "sha256": "f50db3ec42a45766cd23a0d319e680880309b23b2f5be005b414c6155bd33b67",
+      "origin": "pinned-room-input"
+    },
+    {
+      "path": "apps/web/public/environments/display-room-v1/linen-n.webp",
+      "bytes": 101862,
+      "sha256": "c1b5607ced1bc9e37cca9b02811c3dd3377cffef0b9459ad7d483220543f7776",
+      "origin": "pinned-room-input"
+    },
+    {
+      "path": "apps/web/public/environments/display-room-v1/linen.webp",
+      "bytes": 32452,
+      "sha256": "13da3286af27efa40a62bb6c8f506eb0ff3d8ccb55bdc62c06558a441914749a",
+      "origin": "pinned-room-input"
+    },
+    {
+      "path": "apps/web/public/environments/display-room-v1/oak-n.webp",
+      "bytes": 60416,
+      "sha256": "9ca626ac0c8c841d94dd48455062a0f798b4a648403cbc66d8ef4fff71a779a6",
+      "origin": "pinned-room-input"
+    },
+    {
+      "path": "apps/web/public/environments/display-room-v1/oak.webp",
+      "bytes": 24842,
+      "sha256": "8e3033bb0f922efcf0523357b954748359fd12ebacb4a1cf64c3f70b54cf4204",
+      "origin": "pinned-room-input"
+    },
+    {
+      "path": "apps/web/public/environments/display-room-v1/room.glb",
+      "bytes": 1277568,
+      "sha256": "6aefc294ee87fb5f7def9a70c23dd89ad33f8a05db1d684a321aafb8958f7d84",
+      "origin": "pinned-room-input"
+    },
+    {
+      "path": "apps/web/public/environments/display-room-v1/room.hdr",
+      "bytes": 331325,
+      "sha256": "94ad17cdc6db70c5bdce197f6e887259a3bbe44f534141bb004351c5c7ce51f8",
+      "origin": "pinned-room-input"
     },
     {
       "path": "apps/web/public/environments/garden-v3/garden-ambience.wav",
@@ -2461,6 +2753,168 @@
       "origin": "pinned-garden-input"
     },
     {
+      "path": "apps/web/public/environments/tray-room-v1/room.hdr",
+      "bytes": 301069,
+      "sha256": "abb3fe040afd0276f567ec2cf166cd508630f28fd33fb93c94a27b87087c744f",
+      "origin": "pinned-room-input"
+    },
+    {
+      "path": "apps/web/public/environments/tray-room-v1/sand-n.webp",
+      "bytes": 475836,
+      "sha256": "5587f97a1d099faf80df21ea0d4c60f01297a5c821d2caf6e097b91cd0ab4846",
+      "origin": "pinned-room-input"
+    },
+    {
+      "path": "apps/web/public/environments/tray-room-v1/sand.webp",
+      "bytes": 149136,
+      "sha256": "e2b4d2b8192884a1758d7a1eb6f7c5bba59d23a68bb72cdf575a493d99026e48",
+      "origin": "pinned-room-input"
+    },
+    {
+      "path": "apps/web/public/environments/tray-room-v1/table-n.webp",
+      "bytes": 34882,
+      "sha256": "91d5e2e5559845d4ca3f21379332afe1c86b7ba570f16f979eb3af4445b29644",
+      "origin": "pinned-room-input"
+    },
+    {
+      "path": "apps/web/public/environments/tray-room-v1/table-r.webp",
+      "bytes": 15544,
+      "sha256": "240b0cf99d41d8a479bb60f1a43466bba1e4a3b522521a83dce625058f118621",
+      "origin": "pinned-room-input"
+    },
+    {
+      "path": "apps/web/public/environments/tray-room-v1/table.webp",
+      "bytes": 19774,
+      "sha256": "6ee3777c4bd365937f5b9f2c0dec0b6c1481117cc616b3ba474573908dd5d8f6",
+      "origin": "pinned-room-input"
+    },
+    {
+      "path": "apps/web/public/environments/tray-room-v1/tray-wood-n.webp",
+      "bytes": 75416,
+      "sha256": "04bc902344966707c5d4e1a771ce57291fa67f8b978f937743e09e6b9c38e382",
+      "origin": "pinned-room-input"
+    },
+    {
+      "path": "apps/web/public/environments/tray-room-v1/tray-wood-r.webp",
+      "bytes": 23930,
+      "sha256": "d06f18b30013caa575e0386b44890673fe4f219517747c389e4cc1376ed928ec",
+      "origin": "pinned-room-input"
+    },
+    {
+      "path": "apps/web/public/environments/tray-room-v1/tray-wood.webp",
+      "bytes": 31526,
+      "sha256": "9b327250cf49e2f0aca19007b1726c5bcb3876de335b59392ae8153ea7e19dc7",
+      "origin": "pinned-room-input"
+    },
+    {
+      "path": "apps/web/public/imported-assets/christmas-v1/XM_FIREPLACE-376c11442afa3b26.glb",
+      "bytes": 1162088,
+      "sha256": "376c11442afa3b26eaa6b04ea52a06708b5585acc8e276962d20556ff60c97f5",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/christmas-v1/XM_FIREPLACE-42e614cf5e9dc8d9.png",
+      "bytes": 68697,
+      "sha256": "42e614cf5e9dc8d95a8c0783d6d0ecf2a852fd6d142e362c16c0ce1401297495",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/christmas-v1/XM_NATIVITY-108505fe32298a38.glb",
+      "bytes": 1167880,
+      "sha256": "108505fe32298a38932fb90121252136ac9b857f19350339713e87cfef9ef0a6",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/christmas-v1/XM_NATIVITY-f001655381fe188c.png",
+      "bytes": 75682,
+      "sha256": "f001655381fe188cb27be90d66588e6f7c37790df6c67c10bd63b3915ba7878d",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/christmas-v1/XM_NUTCRACKER-68811e86bbb795c9.glb",
+      "bytes": 865524,
+      "sha256": "68811e86bbb795c98ed5f9b74e08f31c36f765ea0f5a8e6339e294f11719a706",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/christmas-v1/XM_NUTCRACKER-6cc889ffd6947263.png",
+      "bytes": 43451,
+      "sha256": "6cc889ffd6947263d60cf6b58caf5c33f8bbbdb86dd733b6d52b9827f0b62b97",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/christmas-v1/XM_POINSETTIA-72d30b4a1c106113.png",
+      "bytes": 76227,
+      "sha256": "72d30b4a1c1061136885bc6513cfd54a7bf9dad09037b7fc2b5d41054b2b0488",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/christmas-v1/XM_POINSETTIA-c8f5f4edad7dda43.glb",
+      "bytes": 1093888,
+      "sha256": "c8f5f4edad7dda4395ba67baf8e68924377be56a9a0c31cc59033a9ae4c6716b",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/christmas-v1/XM_REINDEER-4c9e3199041bb795.png",
+      "bytes": 44594,
+      "sha256": "4c9e3199041bb79511578201fffec88873aa5c3073b81fbae3d1d48c005faab4",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/christmas-v1/XM_REINDEER-b9b9e3037b743105.glb",
+      "bytes": 644272,
+      "sha256": "b9b9e3037b74310534c5aee436a24a902cea1ee1026f9ea4a5624f1880393a23",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/christmas-v1/XM_SANTA-1def3bd4056d0301.glb",
+      "bytes": 811960,
+      "sha256": "1def3bd4056d03013bfcfb777f0d07c3f6a492d8e9165fd43608cbf63477ccfe",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/christmas-v1/XM_SANTA-470a0238da79f36f.png",
+      "bytes": 52773,
+      "sha256": "470a0238da79f36fda237b99f4879e8d14482dc7886375dda89a61c868bc5442",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/christmas-v1/XM_SLEIGH-63c668f4d42a2afa.glb",
+      "bytes": 837636,
+      "sha256": "63c668f4d42a2afa50b0a09cd197d738d5982e7c3f143ec91d5a0834462a39ba",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/christmas-v1/XM_SLEIGH-da1a5e868c2d8cfa.png",
+      "bytes": 62276,
+      "sha256": "da1a5e868c2d8cfa84313e137f1247ee6b3e4ed37253d3cfd3e59d22cec720f7",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/christmas-v1/XM_SNOWGLOBE-258a2a3c778b4c4e.png",
+      "bytes": 58147,
+      "sha256": "258a2a3c778b4c4ecfb476330482721e70916be4f62ac37922072b5821574fa7",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/christmas-v1/XM_SNOWGLOBE-623bab82eff17d7f.glb",
+      "bytes": 833372,
+      "sha256": "623bab82eff17d7fc519b34427a30412a13e77a9bd27412a47543058ac71293f",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/christmas-v1/XM_STOCKING-01b4700b9e948590.png",
+      "bytes": 38878,
+      "sha256": "01b4700b9e94859062d1acf33727e8af26fa5ed2658b88080e67d90cc3fca187",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/christmas-v1/XM_STOCKING-2ff886371d37042d.glb",
+      "bytes": 534208,
+      "sha256": "2ff886371d37042d3b7bfc37140d021644707b82582c8dde913defaba3b313bb",
+      "origin": "pinned-public-asset"
+    },
+    {
       "path": "apps/web/public/imported-assets/cloth-v1/CLT_LONG_CLOTH-7d24fbb1940e9cdb.glb",
       "bytes": 106720,
       "sha256": "7d24fbb1940e9cdb78d586ec69236fdce27fdfe62ee7a839d3128c33f4024a3d",
@@ -2482,6 +2936,246 @@
       "path": "apps/web/public/imported-assets/cloth-v1/CLT_SQUARE_CLOTH.png",
       "bytes": 55190,
       "sha256": "27d8c3716791460b556c2b8b2c13546f8cbffc1a5e58d3ea0c9440d12db340e8",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_CARNATION-845ce32ae03a299c.glb",
+      "bytes": 935560,
+      "sha256": "845ce32ae03a299c5247e1482ac49d9078e4f3711ce60f190b96feac9445a159",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_CARNATION-8ba1d10bf0cbf658.png",
+      "bytes": 66347,
+      "sha256": "8ba1d10bf0cbf658dd18af0e2fb4b0a5d52181719bc09ff619ab8d26a337c8cb",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_DOUBLETEN-244d4e7502c3f12e.png",
+      "bytes": 56471,
+      "sha256": "244d4e7502c3f12e3bef1299a9ef561bd057ad18ed5352a3bb4a83a8be3650e3",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_DOUBLETEN-b9c8a122377a442f.glb",
+      "bytes": 1083512,
+      "sha256": "b9c8a122377a442f123aa6567edd4f1429a358b07d6c0274697e3ce8794efb61",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_DRAGONBOAT-24223281bbc6fa9b.glb",
+      "bytes": 617344,
+      "sha256": "24223281bbc6fa9bf9c0c4112069df9366714401692f6d7e124d469f3b374dc1",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_DRAGONBOAT-ea94d8841bba269a.png",
+      "bytes": 41908,
+      "sha256": "ea94d8841bba269a8d48253ef110a19a6698a8c8b6c54ab42f35ce9ee9855729",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_EASTER-6a4b4af39af61e9d.glb",
+      "bytes": 997888,
+      "sha256": "6a4b4af39af61e9de110b75204347b15568a429af6fb2d6c2b22020832ecc6c7",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_EASTER-af5b66a95b3fecd1.png",
+      "bytes": 78697,
+      "sha256": "af5b66a95b3fecd1db687eeb4961e8e5a660ce16f76d2a0ea844399f6ec27d4f",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_FIRECRACKER-839317be27ba5d38.glb",
+      "bytes": 558432,
+      "sha256": "839317be27ba5d381d06e796419cc4182f122dfb0502b7857e741a796bfe9549",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_FIRECRACKER-fe048f935dc7bb3d.png",
+      "bytes": 42489,
+      "sha256": "fe048f935dc7bb3deda742667d5e61108721d1f7d5aa78f3cfb309db265209e0",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_FIREWORK-5563590eabd8149a.png",
+      "bytes": 52255,
+      "sha256": "5563590eabd8149a1415ba54c095d3fcec09c17a707f0e51dfddd50385330267",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_FIREWORK-6a384605b7b536b9.glb",
+      "bytes": 721136,
+      "sha256": "6a384605b7b536b9dd0d55d664ebb8406f7d38506b6baf5144f344b63a187951",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_HORN-70d438e190ec284c.glb",
+      "bytes": 948040,
+      "sha256": "70d438e190ec284cbc2c672faf57ff1a3d8d39e7a735792d92ea6e2a8cc8f831",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_HORN-d5ec4844b075d4e9.png",
+      "bytes": 58813,
+      "sha256": "d5ec4844b075d4e94786ceafb028685941afe3d29e6879727231257f48c8ce09",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_LIBERTY-46883ffe6dd10cfe.png",
+      "bytes": 38062,
+      "sha256": "46883ffe6dd10cfeff687948e2338241c95ac9cbe55e8fb80b1135f607f96611",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_LIBERTY-e07f15faa5b27753.glb",
+      "bytes": 2583932,
+      "sha256": "e07f15faa5b2775352e326c7577c447649f72d83ab860c520b69140d2d357f49",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_LION-0a2dbff722f97bf9.glb",
+      "bytes": 735664,
+      "sha256": "0a2dbff722f97bf9e80655857a082454e525a63b4cac88137832460ff287f0a4",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_LION-f89884faa9163ddc.png",
+      "bytes": 77273,
+      "sha256": "f89884faa9163ddcd37129119abab0ad30d2a74f7b8ab22de022ee2a659cba1a",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_MAGPIE-0d21c8cbd9c65226.png",
+      "bytes": 45654,
+      "sha256": "0d21c8cbd9c65226573e503e8b0731149414f784475b18376ee2e541bf9c0e4f",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_MAGPIE-acafd6ca5d09ae35.glb",
+      "bytes": 956876,
+      "sha256": "acafd6ca5d09ae356f912d89e94e5a1f340cb8f2f5d551136eff4cd739797aec",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_MOONCAKE-a370b372ab283069.png",
+      "bytes": 50655,
+      "sha256": "a370b372ab28306986395e927ee61e2b703da4a7b705cba11d2a100b2521d1c2",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_MOONCAKE-e7fa7bfeceb84691.glb",
+      "bytes": 651500,
+      "sha256": "e7fa7bfeceb84691b79facc78c9fd336a328e57366e96e6c0531ab42c176c208",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_PUDU-7ac941a491a7ee85.glb",
+      "bytes": 922568,
+      "sha256": "7ac941a491a7ee856f648c31821b3a2129f697200bea990947368c3fd0fdc00e",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_PUDU-ea1be401c42900dc.png",
+      "bytes": 66155,
+      "sha256": "ea1be401c42900dcbe81f04cb98e9858e901a157df87c86c36c94e6897ca1a1a",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_PUMPKIN-52caca7aaee8c371.glb",
+      "bytes": 440744,
+      "sha256": "52caca7aaee8c3714c82def7b6378ec5bb96aacda07e3299fa5c127e097b42aa",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_PUMPKIN-c783731150fa4f6c.png",
+      "bytes": 54290,
+      "sha256": "c783731150fa4f6ce9a1067f85c4f9cb97ce25161dbd57948bba8e8a0f21a78a",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_REDPACKET-cf4dee0b02e1c262.png",
+      "bytes": 75482,
+      "sha256": "cf4dee0b02e1c262bd1efcd6beadae2883b18d4899f663978eac0e973898db74",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_REDPACKET-e2d7dc08e45b7c2d.glb",
+      "bytes": 342124,
+      "sha256": "e2d7dc08e45b7c2d937a9db7af91cc3c8f3825b2cbbb16a197cf876ff72bd26e",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_SKYLANTERN-3f15741108202729.png",
+      "bytes": 46556,
+      "sha256": "3f15741108202729fc51453bb24d83f58bb45b704627deef55150c9a05dfd806",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_SKYLANTERN-b5de3df33bb449bb.glb",
+      "bytes": 399752,
+      "sha256": "b5de3df33bb449bb5cc9c93ac06177ca97224c61947543e07f12b4d2564970a2",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_STPATRICK-8904b4afaf5a6578.png",
+      "bytes": 53949,
+      "sha256": "8904b4afaf5a6578cdcd72f60a080ed423eabed06c09051ec09fdb8123417f16",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_STPATRICK-a4705f28a46409cf.glb",
+      "bytes": 804280,
+      "sha256": "a4705f28a46409cf17c7d1b62e77df272ac7ef22d779b2d08cbc5c37fcb5c84d",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_TANGYUAN-71438ef56673548d.png",
+      "bytes": 41057,
+      "sha256": "71438ef56673548d141e9a2c70b3e05c21ac805daaa737f8de9a7e535fc94280",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_TANGYUAN-bf33ecdbf9462237.glb",
+      "bytes": 464548,
+      "sha256": "bf33ecdbf9462237ea0c1267b7161b5c250b1c6a5bed87bf445d2ceffacf3745",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_TOMB-0543d48c124b189d.glb",
+      "bytes": 1133488,
+      "sha256": "0543d48c124b189d12cc36ddae832bc9663545ffcaf53c397d20ded39e2ea458",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_TOMB-36b6f1cc693bff2d.png",
+      "bytes": 46541,
+      "sha256": "36b6f1cc693bff2dd6119bc5df644cea6537dffb1e20279a216faa2884c91c84",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_TURKEY-091d2a792092e2c3.glb",
+      "bytes": 863080,
+      "sha256": "091d2a792092e2c39b4a8ede6d7371038cc1aff75ae80b3715dc5756bc75b969",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_TURKEY-f755c31018979d4d.png",
+      "bytes": 74656,
+      "sha256": "f755c31018979d4d64573adc98b6d4b8ef0559940dddea7bb712b3cb00961258",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_VALENTINE-352080942a66515c.png",
+      "bytes": 71285,
+      "sha256": "352080942a66515c7bf08b002959ca593d697ec3d48f05dda6e3a8433d47971c",
+      "origin": "pinned-public-asset"
+    },
+    {
+      "path": "apps/web/public/imported-assets/holidays-v1/HD_VALENTINE-451d768a7c678760.glb",
+      "bytes": 970032,
+      "sha256": "451d768a7c6787606aab716c92a534e7daaa297f016f41fa5c7e41aaa5506e7b",
       "origin": "pinned-public-asset"
     },
     {
@@ -5998,571 +6692,709 @@
       "path": "apps/web/src/admin-panel.css",
       "bytes": 3268,
       "sha256": "44e95ee17d82e3d009a35da1adb2c54cab8077b06e8a8d43a295cc86f4f34963",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/admin-panel.tsx",
-      "bytes": 7480,
-      "sha256": "65ee6810fc56a1a91a06a5a4778ef4718f10c6389e0824faa3be2121f9f4ea3a",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "bytes": 7879,
+      "sha256": "231dc7114b9c774e562c9355c0f612722b58e8fd39627b1b683985d863d54ab6",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/asset-listing.ts",
       "bytes": 1044,
       "sha256": "585089b8c1407951ed2801f4fd675fa2cd3ea34d818431a7e5179a1a3433c3f1",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/asset-pool.ts",
       "bytes": 2928,
       "sha256": "1e65a5e3af86e1f6c71c3c97c53c85d014d0d885bc7da0314f54d3593ce3932c",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/bury.ts",
       "bytes": 1695,
       "sha256": "a050bdcc7915f22fafc9d56e0f1ce2707dc21c5315d7067e5eca60fc8b5bcdfd",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/canvas-lifecycle.tsx",
       "bytes": 658,
       "sha256": "5d92e640108886bacc50641bf207d04012ed12d4c1b6e208d4f67da7122616e0",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/catalog-model.tsx",
-      "bytes": 6047,
-      "sha256": "f467f170c9efbc2a82dbe586b84fd60e3c91c4f153e88a9517b04eccc93fa40e",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "bytes": 6157,
+      "sha256": "c6dede03bedfb0c9f917fb40676b64428a8eb4b15da865cc8465bdab720f82e8",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/cloth.ts",
       "bytes": 3803,
       "sha256": "a1175cd236d55c802b0c381234e9318aa1c5463376e002c26cb50e9c43c734d5",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/companion-view.tsx",
       "bytes": 9739,
       "sha256": "54b9f7cf0809f368f9ed4a26adaaf4050753fc4df7780f43c963aff4537c3613",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/companion.ts",
       "bytes": 3753,
       "sha256": "10f6783870f1fc352f946ade85e93c426264c6f80c72891942a16b90086983e8",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/credits.tsx",
       "bytes": 3274,
       "sha256": "d69ced2c51c361e8c42eb6bb28f1634751c958b6b3e22b58840838401e90f024",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/data-management.css",
       "bytes": 2197,
       "sha256": "02b7ade7a75af245596ea2810a034006b3364711cf35c192997c341e7f69dee7",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "apps/web/src/display-room-layout.json",
+      "bytes": 1306,
+      "sha256": "e3a92a51ec8d08679cbd5fa094b31febf858a37e27e4574253b1b1a66a3ed222",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "apps/web/src/display-room-scene.tsx",
+      "bytes": 16271,
+      "sha256": "d24fc291a1618be8f007e8290b8b541be8ec0047d26a2aba90d31fdce4ac4027",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "apps/web/src/display-room-view.tsx",
+      "bytes": 12771,
+      "sha256": "07d816a1c9a317b94754d7bc946c318582aae484aa6af5d5a9c2dd3be82f687a",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "apps/web/src/display-room.css",
+      "bytes": 13326,
+      "sha256": "2731a36d82bf8ed5f44c64907e58c486685da70c9d75611e34870850b52caa2a",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "apps/web/src/display-room.ts",
+      "bytes": 8160,
+      "sha256": "65183f4adebb00bc5a2b43ef8ffb03ff00d21e49dcbe13665e28e652ef0b7d99",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/entry-decision.ts",
       "bytes": 2292,
       "sha256": "6c9c1dddc95344740f0362ebcc42b5e17ed1a0d307a8fbcf8404185ea317eba0",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/entry-gate.css",
       "bytes": 4819,
       "sha256": "0d3222245d51a6777e5ef55311f736d507545d756dcb5ca8b4d5224927ac6006",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/entry-gate.tsx",
-      "bytes": 6536,
-      "sha256": "6ace46182a9450a4e98a247066988a39852cb49a8d7dcc956101a2cd6b716329",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "bytes": 6623,
+      "sha256": "fbccc244e573ea73a9226014c9574c54df21568353b206ab942b14387f8f077c",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/garden-audio.ts",
       "bytes": 1495,
       "sha256": "3eb270e9ec6d4937b60dac780964dbee60857e458d0c46382247a801b3a434c7",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/garden-bridge-details.tsx",
       "bytes": 8161,
       "sha256": "25b2aa18bdfb755e91a877254ccd1a3c953bf72afe2115232ba848271bf07532",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/garden-colliders-v2.json",
       "bytes": 34093,
       "sha256": "cdfa286b6d6a759c6b45c145a3e3e901d742674d077fdb00b930d569d5f6bc90",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/garden-environment.ts",
       "bytes": 2111,
       "sha256": "2cdd17d6abdd1d5d7ca47c84bd0d4b1f3222961e6b609074870176115668cb11",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/garden-experience.tsx",
       "bytes": 18835,
       "sha256": "e8a93ef5fb31454c6f415432c6c60e6336fd118bc1d8b088d70c1f49fb94cf3f",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/garden-extras.tsx",
       "bytes": 13540,
       "sha256": "0720e56ab7aebbcbf75f66b139abd1345b2f9fbba4f664be1b4b565b4472ef81",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/garden-ground.ts",
       "bytes": 6341,
       "sha256": "47af9538b6fe228cd2f4bae84276e7ac4ad1dee33ecec788e70845f58d6444c1",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/garden-landmarks.tsx",
       "bytes": 12883,
       "sha256": "73d0115400465d18e51e72c53d4889c99045a0033e310efb6932ae79db015a50",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/garden-layout.ts",
       "bytes": 14264,
       "sha256": "64fe5671187aa120468561fb5b2dfd0aba047511cc0090e7e813f7f05250ce4d",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/garden-materials.ts",
       "bytes": 4059,
       "sha256": "8b799e25877fda3d39f16e0bc9ff01e1a87c34036d4707597260a642a4128337",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/garden-navigation.ts",
       "bytes": 3256,
       "sha256": "30b62ef513a1f3541a7edfbefc7edbd53441d996f132ca8d7cf2bb0f2bbb2392",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/garden-pond-life.tsx",
       "bytes": 13478,
       "sha256": "e4c3c85fb8207e6c8e2daa766c9c30731c31a1046b0cc406e5708a5b413d0d5e",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/garden-preferences.ts",
       "bytes": 2193,
       "sha256": "2e9a84abbc98dfc3fd6b680bf30c40c1e2232a0dead5b69ff2e31e2fe1ed9dff",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/garden-reflection.ts",
       "bytes": 3300,
       "sha256": "3fd75323bc6074bb83ea09bd4ce70967bfbff811208cf3cd4f3392a5ea745c8f",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/garden-shaders.ts",
       "bytes": 21503,
       "sha256": "86ae64af6228b94dccbfb435403ca50a33032afb933517adddc387318e40808e",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/garden-sky.tsx",
       "bytes": 3253,
       "sha256": "64c161e8b50d3f0c2c9fdf118d3ba4e3774cb18c3efe9dafdb4437cbdd87876b",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/garden-surfaces.ts",
       "bytes": 5028,
       "sha256": "249b43ab0c18ee8ebadf9a374a753ac56ab6b9367a15df3ec889195e08c6e507",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/garden-vegetation.tsx",
       "bytes": 17410,
       "sha256": "4c424024eeb6dd113fafb77567cf839bfc4eda12db8deb26ff8066d3a71dfd60",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/garden-water.tsx",
       "bytes": 663,
       "sha256": "13451fc249aa03814340800aa82011500832f35cf716da788f60efdd8cb39c62",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/garden.css",
       "bytes": 1972,
       "sha256": "c06590d11182d25d14be74d0279cc2f71a838d205fe9bd3ab363aeb801e6ef2c",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "apps/web/src/hand-tray.tsx",
+      "bytes": 1329,
+      "sha256": "07ca15e4764e1bd65f3860fe3d57277d784ffeb11c6778803a9f26bcd50f0a76",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/help-cards.ts",
-      "bytes": 1929,
-      "sha256": "eac2ecb7ce5045ad333ad4381d47ab8fe515aed310bb0200538a6e25e06ec113",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "bytes": 2238,
+      "sha256": "20a55ccc9706de425fb487ebc740e6823401a66d4f5060ddcbd2f4067fefc0b1",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "apps/web/src/i18n/engine.ts",
+      "bytes": 6196,
+      "sha256": "330cfb4c8ce80aa6e9ebf04a8b929f4ed9c80b45a12b74b04c5077dd5367e502",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "apps/web/src/i18n/files.d.ts",
+      "bytes": 74,
+      "sha256": "c7e1e123553782168d426736d0eba204dd5ce59283fac1a7632895c9e3bb854f",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "apps/web/src/i18n/index.ts",
+      "bytes": 4415,
+      "sha256": "10a6a0a6a058ee008992f6715afbd246a509f8964af2ed9c58907b0c7bc384d6",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "apps/web/src/i18n/languages.ts",
+      "bytes": 2115,
+      "sha256": "a5c84027951ace943f7f3382394e22edb2dc5512c6176c864aff357e1d53e8c4",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "apps/web/src/i18n/locales/en.json",
+      "bytes": 72160,
+      "sha256": "c59a65dea7eb76d8fba065db64c55e2008aa34e80c03706003df27177d588839",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "apps/web/src/i18n/locales/ja.json",
+      "bytes": 82423,
+      "sha256": "efbe303b2fb86c8da1b7bc80694157e34cdc71d90a5a197c72e7b4b9b30149ae",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "apps/web/src/i18n/locales/ko.json",
+      "bytes": 78748,
+      "sha256": "9eac03798f6c1c88c5ad61178587c2ef91843a4ee8740fd0112645826620e9f1",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "apps/web/src/i18n/locales/zh-Hans.json",
+      "bytes": 67064,
+      "sha256": "871a47d8dc13febe3704b9e1b7d1a3c18a87bfba6e0ef8f89f9a8cbbad0d2473",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "apps/web/src/i18n/page.ts",
+      "bytes": 4186,
+      "sha256": "537cda70d93c25dd78426aed38f205637dfcf72e6246af7b3ac503a56583046e",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "apps/web/src/i18n/picker.css",
+      "bytes": 3935,
+      "sha256": "3ca811a064efe239fd318111ef1ce6b4f60b3fe41f64c917cd87107d1d5c1fcc",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "apps/web/src/i18n/picker.tsx",
+      "bytes": 1171,
+      "sha256": "49bcf70320f77ddd1bde4a6912f0f2407631b330c863aa26d11db57aa7c1a4f5",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/look-at-object.ts",
       "bytes": 1484,
       "sha256": "b467b4d4fcdf21ee95bdc3fa0eb32254173a8d18c13b560077fee4cfdef28a01",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/main.tsx",
-      "bytes": 90422,
-      "sha256": "d0365cbd4b8a93f52a9fb7362339180b780bb51cb27d69621d061dba6fe8cbbf",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "bytes": 106827,
+      "sha256": "5eb425faa7da8c474adcad1d18b8bd10651c70b1789f45ee547e2f0e6af2eb45",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/model-size.ts",
-      "bytes": 2388,
-      "sha256": "5334df0e672609f4a52cc0324a597678ac461dc8939d25d67e177e25f5772614",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "bytes": 3344,
+      "sha256": "82e517d4db4af1a555e72804c44fe764b48d4eadd69cf8e6f502f6fb84e0e814",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/object-mark.tsx",
       "bytes": 703,
       "sha256": "73fbbdb0ece5995e8d7a853058eb6e0cea6d79661d060fc72a3024601b465a0f",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/png-export.tsx",
       "bytes": 3158,
       "sha256": "356f60d8894491cdeb32c1b3f7568a9a63943d41fbe90cefde88aae660c7e491",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "apps/web/src/polish.css",
+      "bytes": 9697,
+      "sha256": "2a351a2fa3f27c89ecf02ef879f6ec5d1aab7d6f40471d7d1b240d399312040e",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/presence.ts",
       "bytes": 2443,
       "sha256": "cf8374e04ed2653910cd19ed83b71451dbb977d60e347a7c6d6953e9d7e5be56",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/quick-tools-placement.ts",
       "bytes": 1688,
       "sha256": "2e7134b910697a341011e9bdf6c5946fd1e94cc8015ad266f3397901a639d2ac",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/receipt-retry.ts",
       "bytes": 1192,
       "sha256": "584826ac467be1f7b491119aebf67146605b086f6799556f774bbd5890f12e58",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/reconnect-policy.ts",
-      "bytes": 932,
-      "sha256": "cefb60728b5c119d87aa38275036c1e525a6f08c674f720f103cb396eb4cd0cd",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "bytes": 1260,
+      "sha256": "3a2d91bbd248026b5692f7b2ba6ed57ff8d36aa77ed5e34c2830280c39be503c",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/remote-motion.ts",
       "bytes": 4055,
       "sha256": "1ad3896c4616027e074191b1ea69b7be87c7712b4723275f281abef5971a96b5",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/request-label.ts",
       "bytes": 1551,
       "sha256": "f416fc6410efdee47dea8007b33b919c18d14170f22382c06eb0741df294d192",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/ribbon-view.tsx",
       "bytes": 4754,
       "sha256": "b21bc8b68e405571b5e4d2bad666f2eb3e2b6e8b47728fd1cab56f0aef5e5900",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/ribbon.ts",
       "bytes": 7109,
       "sha256": "f1e11bd8edb671acf74cbcc8bce89ede08f46f7229f5917930df02219ce79c96",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/room-lighting.tsx",
-      "bytes": 10500,
-      "sha256": "586e86789badac06ac5a40184cbcf8599900e7eab67b5f77a297d53b205d07c0",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "bytes": 11212,
+      "sha256": "99f90ebce7349396192fda1fa59202b1adf37f6830e5250f53710c4ed5902989",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/room-moods.ts",
       "bytes": 4632,
       "sha256": "a8d763c79a4d16ddca5f3d054d9e626bfbe0affe7ec902f5d1d5c5b3793ae5af",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "apps/web/src/room-state.ts",
+      "bytes": 3844,
+      "sha256": "809a11ccbdf3ecbeabf1e1c998308c2f0f42a0cd83c044e17ae3dd562563af48",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "apps/web/src/sand-sound.ts",
+      "bytes": 5479,
+      "sha256": "0a580a6fef3bca9d8686a653c1301eef6753c3377d0a110f21ce08c9fe7d4b29",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/sandtray-surface.tsx",
-      "bytes": 25522,
-      "sha256": "61a2cbcb16b8aa7a8c1475741401516c9e7b1f88d92ffebb3fe1f0022ae40581",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "bytes": 26989,
+      "sha256": "01cddc9ca66d5438068be13b871d3439cdd98cb9b4c25d123516c6bcf016d355",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/session-tools.tsx",
-      "bytes": 13632,
-      "sha256": "2406cdf5bfe9dc45fc2a8388e07677bab71c48d6acaa2ff397022ab4fa0b18fb",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "bytes": 13620,
+      "sha256": "1c2d3f9ec4179c8b86917fbe3d6b7a6ea8b201be7e0ccd0e2b79b9294b3bb654",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/shared-room.ts",
-      "bytes": 23391,
-      "sha256": "0deac0dd5305b676f7a9e0d646ae5c24d00a1861f73f37b491afa0a94e6d0b17",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "bytes": 29222,
+      "sha256": "6a60b9d7f7c414a19315bf7281ed3b700fce130b62dc6e6f3665b75b967193bd",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/shelf-groups.ts",
-      "bytes": 2713,
-      "sha256": "fdc43f7bc45832decc7b9f987d38470164f78f14711785a8728b53affc3c8c6c",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "bytes": 2990,
+      "sha256": "19e35813386c25e49b71ac7a46d77a61cc7f687beefc2d258da5706aea7df7be",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/shelf-memory.ts",
       "bytes": 1332,
       "sha256": "c9ed8ce00199b541e71c479ef0af083d1f6471343383cbb2fb3900a52f7bee7e",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/status-chip.tsx",
       "bytes": 366,
       "sha256": "d25636e6d4a7587b1d2bd954ed80785e5752d9d1ceb2e7d192010f453a64294c",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/status-tone.ts",
       "bytes": 1412,
       "sha256": "4e01a64e9ffcbc415446782e319f2a48f7db9a8bb69d93fd1b54c028b3bda1b0",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/style.css",
-      "bytes": 34791,
-      "sha256": "024c8ac463b9d0f1829c1cbe10719e56b35d065a1e095683d05c10541ca42071",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "bytes": 37821,
+      "sha256": "80e75fd24880b482b61b0c204614d786531c59e8d421e244ed1bcfcbb7519684",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/stylized-shader.ts",
       "bytes": 4835,
       "sha256": "d9dea253fedd05e42cdcd2cd9fbdc3a32f3bbffd2593dd1739b271a6a062c8f0",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/telescope.ts",
       "bytes": 2056,
       "sha256": "190f7f89b7ff3508a5873f3464be928a27434af5c887baf10694077f14a50667",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/tray-layout.ts",
       "bytes": 2492,
       "sha256": "9c03bc5ee9789bd76a5e94f731afe6670a3501a8cfd6f89bac543b340024966b",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/tray-model.ts",
-      "bytes": 21435,
-      "sha256": "b824d22b51b5792eea6004e357b5851fdeb4f4fc433f03e8d667b6f932ad740d",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "bytes": 25086,
+      "sha256": "5a4788160bb5be052ef4fff9cede70c2860563fddd9b9faed93a7476c84b0f18",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "apps/web/src/tray-room.tsx",
+      "bytes": 7653,
+      "sha256": "047f6d470594e1b3a6d35b36c1243fcd2ecb0e5a9f9cf9d37bd7011e16ee6404",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/tray-setup.tsx",
       "bytes": 3458,
       "sha256": "319cf8934c73d6153e48271806ad62c9226609fabdfe822a9031cf334d327475",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/tray-textures.ts",
       "bytes": 3152,
       "sha256": "a484bb2565cce272afaec988732467c2cce3f622315b3af8ea08dd0ad4e75e60",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "apps/web/src/tray-walk-view.tsx",
+      "bytes": 13046,
+      "sha256": "48783bb525b94a8aa5bd3c2ac45b332dc2e65c757030b69875eaad66299c1cdf",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "apps/web/src/tray-walk.ts",
+      "bytes": 5259,
+      "sha256": "f03cdc4a79c515c1b8042570fa33e941d3f4c9b4bf02808efa82737c0f91f222",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/tunnel-view.tsx",
       "bytes": 2913,
       "sha256": "328b315e5fcd0de05c1fe36a28f9ba33ed9cf01c927bfde37e2276527382360a",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/tunnel.ts",
-      "bytes": 2475,
-      "sha256": "21905a8d1e9e3c2fca5c598266253cfb42470e7f5959f8989a6a8360545d2b1c",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "bytes": 2727,
+      "sha256": "130fff866890dca2210feb70346d2aaff193a89471cc4c94caf649e850b05133",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/src/ui-icons.tsx",
-      "bytes": 3366,
-      "sha256": "ea29062f81469c45610a26ecb4e89c233a3a1b00e243d8d4c791b3007d691dbf",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "bytes": 3878,
+      "sha256": "b20c57c6c33878a17dca2fecf21d1292297a5db7d42f65062039e42d5523acef",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/web/vite.config.ts",
       "bytes": 275,
       "sha256": "0a96e713417c4b4297377923fa71d2f32eb252b2da3fc90191d4c9d880ba1e75",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/worker/asset-bindings.d.ts",
       "bytes": 922,
       "sha256": "0a5f553f9047e05a4a51e4051416680af068260a0de06b5eb3046db17e76d755",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/worker/migrations/0001_directory.sql",
       "bytes": 643,
       "sha256": "cce41942543fdda98d5764999013ba84dbd53aab0310a998a4dd0c8194bdf02a",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/worker/migrations/0002_versions.sql",
       "bytes": 338,
       "sha256": "cec6c15447a144c9ac2c0cae10fac0e53a80c825ff80e71f95c1108a9b5bade7",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/worker/migrations/0003_archive.sql",
       "bytes": 408,
       "sha256": "b1aae2e94297f42a4268c0d9c64d8e63e882f2a6a53d05fb80cc5f9be14c5fec",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/worker/migrations/0004_archive_generation.sql",
       "bytes": 76,
       "sha256": "efbf33bf5d69806d0215be2d8b8c6803d0ac8fe76ee5c23092268228cc3f0b1e",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/worker/migrations/0005_data_management.sql",
       "bytes": 337,
       "sha256": "29d1e1769f2e7b07e95fd8f5b623c5f308aacd42ace4b9428f804abf2119fffa",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/worker/migrations/0006_admin_enrollment.sql",
       "bytes": 1014,
       "sha256": "f7daca8dd63a3a7b742224e093194785ebb0f2ef1fdc164d9b80875221423505",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/worker/package.json",
       "bytes": 77,
       "sha256": "635f081bff75267343acd4b33be6d7f98cc0d523a55abd43f23b8ac402a13b3c",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/worker/src/admin.ts",
       "bytes": 11892,
       "sha256": "91ccdba2246629c0a872630c6f19342f7d0971ea3489dc1b9052a5053ae8c78d",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/worker/src/asset-delivery.ts",
       "bytes": 3978,
       "sha256": "b4de7fe612ae5f3cbefa4cb4e9ed0bc68a20a159432c6ab1b71f253b2ebf6092",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/worker/src/auth.ts",
       "bytes": 7857,
       "sha256": "1520cd029c91f04bd3e5230c52fb96d13147a3179ce31bfae8a9a52e4945a2c3",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/worker/src/coordinator.ts",
       "bytes": 15274,
       "sha256": "96549ba77643c7625a60dd30215f80dcd879fac6f023a618c4e2b67599e0da76",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/worker/src/env.ts",
       "bytes": 1133,
       "sha256": "e6e0c0b3e50211622290567ea94a7e78d8a205024d04c78aaa654c1a5fbb952b",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/worker/src/http.ts",
       "bytes": 2097,
       "sha256": "a76b832fc74cd4f0c56033bad24a252f36a902de6e4b2d4656d03866c691c3c1",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/worker/src/index.ts",
       "bytes": 12883,
       "sha256": "01894637265e936362864cd44cbce1d8525b0ff09b444cad3de4d43c408e5f83",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/worker/src/oidc-verify.ts",
       "bytes": 678,
       "sha256": "b5d5e248603021b54274d9d90e810abab9772d340e4b46af0688eb0bafb40198",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/worker/src/peer-online.ts",
       "bytes": 509,
       "sha256": "eb75d2b13aed478cc9e04a7209344a5ac5c69f576fbedb434415520863194a3a",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/worker/src/policy.ts",
       "bytes": 1942,
       "sha256": "f002fb1bacd0ad7caab8c5c9799de02344f5e2d35a6fffb3e1fa2b9dd931aac7",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/worker/src/ribbons.ts",
       "bytes": 1670,
       "sha256": "d29e25f72712168506a3cdb586aa43a0f672f922c746e81dc2a8dfe8201e5d9a",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/worker/src/room.ts",
-      "bytes": 11423,
-      "sha256": "5f8bbedcee3e886678b66c748d2ad923f966a3c504916bb5ffb966a07ea74b83",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "bytes": 11631,
+      "sha256": "7cde161d675e3ea48e646c1a0d99ff0fcb1658405e218c1537c961ca7d191f2e",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/worker/src/sessions.ts",
       "bytes": 15621,
       "sha256": "e2a13943cc8422a8b05cce3237af354adc3a9c82e4654d054ed41f7e9c7d410e",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/worker/src/static-gate.ts",
       "bytes": 2145,
       "sha256": "9918e3fb841e7280c0f378ef2ba954134cb89020d5617acf6ad285447ff7d0e5",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/worker/src/sync.ts",
-      "bytes": 41138,
-      "sha256": "1bb6c406e5240ce71ce19346771ed71b5bb2eaa91ebca79dbac08b4dcf76f784",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "bytes": 42543,
+      "sha256": "06ebbc7003719c74e621b0e0deaa9b6e4307aec89ab069ed55e71f017dac107d",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/worker/src/tombstones.ts",
       "bytes": 1577,
       "sha256": "39426760049545c87de243423306d30ce9623d47cb38943f826ce643fb02d96c",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/worker/src/trays.ts",
       "bytes": 6389,
       "sha256": "7b1b6d62a2801e750aa1864e77fb37cbc81b18a771a5938711f49f64b4f0373f",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/worker/src/ws-frame-budget.ts",
       "bytes": 1593,
       "sha256": "3b90d49bca07b8fadf099f1cc8e92f0575503c1a15efc0c7a02585781be7e8ef",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "apps/worker/wrangler.jsonc",
@@ -6614,8 +7446,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 1656,
-      "sha256": "c4eefe8accf1f700b27dd952809a982f62290068fb043ded32cffc0a45b433d5",
+      "bytes": 2835,
+      "sha256": "b526ca00287dcbed5cd6f802245a1d0aebdaa6b60d2bfaccb7ac630c2d7783fc",
       "origin": "generated"
     },
     {
@@ -6633,223 +7465,649 @@
     {
       "path": "package-lock.json",
       "bytes": 139880,
-      "sha256": "d0c51de3a7bfbd2fb41ae715df4496c0678b638369b61dbee40fd2e07d96ee1c",
+      "sha256": "ee2846b9765df6f5a05718ffdf62881d116a3ce0e78e5c9875924fbeac966073",
       "origin": "generated"
     },
     {
       "path": "package.json",
       "bytes": 1776,
-      "sha256": "89854a60687989da3781cbadb6db527010af2d424447a4d8696d71d007cfcea2",
+      "sha256": "b4e6a33c41b9a49acdd35b606bba660b87e1065ff2148721bde3347cbf50fbaa",
       "origin": "generated"
     },
     {
       "path": "packages/asset-catalog/package.json",
       "bytes": 110,
       "sha256": "0666ddb559493bd3b8093ab3b4fe868879da8d29b6abb759b27dc7001ff8aea3",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "packages/asset-catalog/src/adventure-v1.json",
       "bytes": 3,
       "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "packages/asset-catalog/src/animals-v1.json",
       "bytes": 3,
       "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "packages/asset-catalog/src/animals-v2.json",
       "bytes": 3,
       "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-packs-v593.json",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-packs-v702.json",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-shots-v16.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-shots-v17.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-shots-v18.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-shots-v19.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-shots-v2.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-shots-v21.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-shots-v22.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-shots-v23.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-shots-v24.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-shots-v25.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-shots-v28.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-shots-v29.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-shots-v3.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-shots-v30.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-shots-v33.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-shots-v36.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-shots-v37.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-shots-v38.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-shots-v39.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-shots-v42.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-shots-v43.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-shots-v44.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-shots-v45.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-shots-v46.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-shots-v47.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-shots-v48.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-shots-v49.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-shots-v593.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-shots-v7.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-shots-v702.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-shots-v703.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-thumbs.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-v1.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-v10.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-v11.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-v12.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-v13.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-v14.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-v15.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-v2.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-v20.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-v26.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-v27.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-v3.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-v31.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-v32.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-v34.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-v35.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-v4.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-v40.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-v41.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-v5.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-v50.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-v593.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-v6.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-v702.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-v703.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-v8.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/art-v9.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "packages/asset-catalog/src/bits-v1.json",
       "bytes": 3,
       "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "packages/asset-catalog/src/blendercity-v1.json",
       "bytes": 3,
       "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/characters-zh.json",
+      "bytes": 2655,
+      "sha256": "933fbb6c5960577bd94db75b01ff71beedc9562c1db7c841d05499a504ba7dfe",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/christmas-v1.json",
+      "bytes": 7016,
+      "sha256": "94846e04ca8a7bb3259f8054f186469f2b3b41c41aac3c7a65542421eb387014",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "packages/asset-catalog/src/cloth-v1.json",
       "bytes": 1546,
       "sha256": "402a4602c38879ad04058949d76a9a673d28d0963039f031191f60b7394f4426",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "packages/asset-catalog/src/dev-puppet-v1.json",
       "bytes": 460,
       "sha256": "431b43f6dffc3ed08616026f9c592e918c7705e0d2b91b0c86a6562c7fe273dc",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/furniture-zh.json",
+      "bytes": 6898,
+      "sha256": "2730e862e1a34d486e50296fa9e203adb143bd031337ff033d896fcead4f8fb8",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "packages/asset-catalog/src/glbsymbol-v1.json",
       "bytes": 3,
       "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/gobkit-v1.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/holidays-v1.json",
+      "bytes": 15443,
+      "sha256": "af065758000f81ef677de38466b7976009bf141e08ef4c84ace91e571f6a94bc",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "packages/asset-catalog/src/houshin-v1.json",
       "bytes": 3,
       "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "packages/asset-catalog/src/imported-v1.json",
       "bytes": 340731,
       "sha256": "d24b02fbcb9d4ec310b3a7585cb616be279f175ea14eafacf968f0f24c8ac4e3",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "packages/asset-catalog/src/index.ts",
-      "bytes": 8603,
-      "sha256": "7a68a420368deac4ad35a4fe319f950ba9f10dd4ce7f46ff64b4707b36f2e967",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "bytes": 15225,
+      "sha256": "1828608e9851db73fbc920a34435efbc1f37c3285b1c8aed65c2b413d9df3e07",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "packages/asset-catalog/src/megakits-v1.json",
       "bytes": 13177,
       "sha256": "36e02bf69c59f9c9643954479ab459e0ee002eee4f47667e6d18329f59550c81",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/mini-zh.json",
+      "bytes": 1347,
+      "sha256": "80fc5b6644b3afabe24652c96cfcc15ad6ab3c1488e13f0041b25057e68fd2e5",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "packages/asset-catalog/src/olympians-v1.json",
       "bytes": 3,
       "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/parts-v1.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/parts-v2.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "packages/asset-catalog/src/pocketworld-v1.json",
       "bytes": 3,
       "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "packages/asset-catalog/src/polypizza-v1.json",
       "bytes": 3,
       "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/props-zh.json",
+      "bytes": 3,
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "packages/asset-catalog/src/provenance.ts",
-      "bytes": 6733,
-      "sha256": "40aef3bde185801d35cb1ea9aca4f3cbeb94535f52b0666820562f467007993b",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "bytes": 7278,
+      "sha256": "ea527c279a2db4e1d4fdb5d3620b165304ad57fa42c961596940f4eefb0bf073",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "packages/asset-catalog/src/scenery-zh.json",
+      "bytes": 1599,
+      "sha256": "8d55745070fe020278dd6da88c71bc920f468329ff9c746a8abb3ce1bd9dd681",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "packages/asset-catalog/src/sunmoonlake-v1.json",
       "bytes": 3,
       "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "packages/asset-catalog/src/tunnel-v1.json",
       "bytes": 2284,
       "sha256": "bfd73bab96370f9c941abbcb1255b7a68cc84fdbe9a357b8fb9a6ab29b08ca1e",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "packages/asset-catalog/src/twfarm-v1.json",
       "bytes": 3,
       "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "packages/asset-catalog/src/twscenic-v1.json",
       "bytes": 3,
       "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "packages/asset-catalog/src/usermodels-v1.json",
       "bytes": 3,
       "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "packages/protocol/package.json",
       "bytes": 106,
       "sha256": "916ada33664609d5a3ebf896a6fa8c8408fe6a20f471eb4824d1dfc520e69c5b",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "packages/protocol/src/index.ts",
-      "bytes": 26246,
-      "sha256": "d2e9aff29a7a35612b0fabb97a3d3f50f572ac7a69f894826bb54215d6ccc7ce",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "bytes": 27594,
+      "sha256": "56738bd57894221392f11cddd55958d5a31c91d2d91d81ad99d262c3b60e93f1",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "packages/room-core/package.json",
       "bytes": 107,
       "sha256": "9111c567bc23f23b491511bc1bec6c95cee6be53a3fb262c837c50ae63b113d7",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "packages/room-core/src/animation.ts",
       "bytes": 952,
       "sha256": "a96783a1484eb6f3dd7adf3d70cf239dcad5c1da969460db232b451fb92936c4",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "packages/room-core/src/grant-lifecycle.ts",
       "bytes": 3482,
       "sha256": "f3781a162830a2229888c2949bab24ffb26a193f5d46d59b163409b204f28574",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "packages/room-core/src/index.ts",
       "bytes": 7339,
       "sha256": "8ce1034812d0d4c39fb53cac646048607d82c8eafd7466e6e2badec08206a0a9",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "packages/sand-engine/package.json",
       "bytes": 559,
       "sha256": "fd92f788aade2563ce1d0159832bbc58d9d994e4a2a871633d99cca1cacf509d",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "packages/sand-engine/src/core.ts",
       "bytes": 13139,
       "sha256": "0eba27d71e67981a157817f2c13a54a54682d97c6ea4fdb5c2ccf4631c1f40bb",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "packages/sand-engine/src/paint.ts",
       "bytes": 2785,
       "sha256": "162e9fd199d720a03980ce6b10db60910d473f2be501506aebe569a35922bd83",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "packages/sand-engine/src/render.ts",
       "bytes": 11695,
       "sha256": "076e6f44b1138b0f8aeff747848644fc8dabbb7743a959253ba42d309a08283f",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "packages/sand-engine/src/tray.ts",
       "bytes": 1610,
       "sha256": "ebee6fcd160fe1ad7b69a840ecb3fad57ebf2d5cdd4b7140df775d8123c86eb1",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "playwright.public.config.ts",
-      "bytes": 867,
-      "sha256": "1e4e2eab012f566959e539846b885961a834caa6bfc37c73ae83d3e0df1dfd4f",
+      "bytes": 966,
+      "sha256": "5bfa76d1d335cdd9ece2e63ab3bb8e8c19e73e72c0a8d7b7d74289ffd13ebfc5",
       "origin": "generated"
     },
     {
       "path": "README.md",
-      "bytes": 4700,
-      "sha256": "f0bfdd78e775fdd72cca6ce1ccead8c9b67064273b036b7b15fc08c18432ce87",
+      "bytes": 5191,
+      "sha256": "772c2c59ceea085afda6236633c64c2b043c3cd08fa47a7b6634c64048ef36a8",
       "origin": "generated"
     },
     {
@@ -6862,289 +8120,319 @@
       "path": "specs/001-sandtray/contracts/asset-draft.schema.json",
       "bytes": 958,
       "sha256": "6aa33a45772fed464088075510e2b1e48561b6c161a0d63188567ed17fe3fbd7",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "specs/001-sandtray/contracts/asset-release.schema.json",
       "bytes": 8260,
       "sha256": "620179d105e82c15586e54b41d621321b0229ee2a14384b6da09ce9f5ce2a44d",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "specs/001-sandtray/contracts/grant.schema.json",
       "bytes": 1668,
       "sha256": "0fa4163b92b856c8cbe5e00b388e171130cd5c821f068ba6ee39ca3c6b960a49",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "specs/001-sandtray/contracts/lease.schema.json",
       "bytes": 1111,
       "sha256": "abb1a1cbca7af12952cfd64f31b34a2cf419d5e378abc6fcf0b6f9e952064525",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "specs/001-sandtray/contracts/openapi.json",
       "bytes": 90318,
       "sha256": "4a7e218112a623bdb33ef0775448d8e25afc690e97308cae1482e0fa01af6aa5",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "specs/001-sandtray/contracts/scene-v1.schema.json",
       "bytes": 7913,
       "sha256": "6101df512c2f01a3f42c0a0de84e5086376d1a269afccc2ba79930e5d5e48d92",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "specs/001-sandtray/contracts/scene.schema.json",
       "bytes": 17668,
       "sha256": "93f17283842a98d283c27602ee9f9e624660cac8764d2386d49c73826bd3a9ae",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "specs/001-sandtray/contracts/ws-inbound.schema.json",
       "bytes": 45575,
       "sha256": "eebc00ef6f543d8a0af075b24a49c5d4b15ff2d7d4906a180a969e7d562a2eee",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "specs/001-sandtray/contracts/ws-outbound.schema.json",
-      "bytes": 30952,
-      "sha256": "6976fae95ffefef79566ae2898291005eaba582877de2c3e69ae945b6a8383fa",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "bytes": 39903,
+      "sha256": "6b0607313af217ffcc2028d99ba8285e15a1abba7469f7d3bf6bb5c1d558e58d",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/animation.test.ts",
       "bytes": 1096,
       "sha256": "9296e00050a2ae1b0ec0d6ea3cf6936e27f97e471440606fcb353a599b717131",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "tests/art-593.ts",
+      "bytes": 63,
+      "sha256": "6a78c34e3dc098282658743b828b028be5f6308372f838702c2963b9502b6afb",
+      "origin": "generated"
     },
     {
       "path": "tests/bury.test.ts",
       "bytes": 1475,
       "sha256": "5bae89746b8c2f2b2435305a0768f9e65377896169561754416d5360a2afb523",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "tests/christmas-assets.test.ts",
+      "bytes": 4091,
+      "sha256": "a73ec631b24151164ddbeacdd04eeec9cb012d8eb267f50d67588ab43b2ad2eb",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/client-presence.test.ts",
       "bytes": 3100,
       "sha256": "92ab817dd264346e1250b4c376365c5b0fcf710651b1ed203b7e296485b9ad2b",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/cloth-disclosure.test.ts",
       "bytes": 3086,
       "sha256": "6ffd1973c4692a4798abeec207bcecac7fe1de58a9a44a6956adb45ca2659f54",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/cloth.test.ts",
       "bytes": 7215,
       "sha256": "ddc819ffd2172b6558b8431174b59940b602ef42f67b20efbf0527820218a3ff",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/color-variant.test.ts",
       "bytes": 4039,
       "sha256": "5e85d490fb8a3fa652f1411627d0dd77987bdd7af3b16d933fb77ad398a3a3b8",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/companion-characters.test.ts",
       "bytes": 1770,
       "sha256": "d6a213a6e41299e94880c5928123c2f40adf3c52898892b5337f5e6d272b619a",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/companion.test.ts",
       "bytes": 3353,
       "sha256": "4a842414eadec66f16ab85d89a39f43342194140efd993e493362a5b440d8f16",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "tests/display-room.test.ts",
+      "bytes": 7264,
+      "sha256": "0d01dd40a76f74d3b0ea0cc5fe6b97a270b15b7b8f4291602f379d6c8a95397d",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/entry-gate.test.ts",
       "bytes": 3481,
       "sha256": "f2cb3ea4bfe353dc9247e402f9a3880d03621282481b92cc0a1306ce2a2373c7",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/garden-audio.test.ts",
       "bytes": 2769,
       "sha256": "65286017173dcbf2f1d40adc9a30f4b8b602d23edf00be3a8ea3e7f11c1d33ae",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/garden-bridge-details.test.ts",
       "bytes": 8269,
       "sha256": "ff9e8cddbe1679594b30f975b7cf9e48300bb61ef4e28404a44c6edbcd3f2539",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/garden-g3-layout.test.ts",
-      "bytes": 5068,
-      "sha256": "0110e99d68e5830537117a8b4e243d7e8428fabfa197404e26481ed0f99ade75",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "bytes": 5207,
+      "sha256": "2e267c889a690897c3295bb6651b540062d0d9f3ad352f7d1ac7b9e63fd5c130",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/garden-landmarks.test.ts",
       "bytes": 11670,
       "sha256": "88a9c6744b150a8013f8414332c32e7e3933f68c46881d9d0761e4fbca321314",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/garden-pond-life.test.ts",
       "bytes": 11425,
       "sha256": "4dc245f586b6e61467b8a03e8ff41f0c961517d38394bac2abb384a88b4a3ac6",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/garden-preferences.test.ts",
       "bytes": 2093,
       "sha256": "46d56ce3dec77f9a101d189e3493991b2063fe77a0ece71424c4946f31d8113a",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/garden-reflection.test.ts",
       "bytes": 1001,
       "sha256": "fbb2d5b82066b2d65a130edbf723ca213aa6db4c4ebf98573df8a18df059aa32",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/garden-visual.test.ts",
-      "bytes": 9021,
-      "sha256": "820490788d5e9190776f57b8d6a415f151833a179fc6434727cdf477d3d25122",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "bytes": 9686,
+      "sha256": "87f15731407817cd084b1f58c1e030adcb8df04a8544304e857e30257f5d5a6e",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/garden-wow-g1.test.ts",
       "bytes": 6017,
       "sha256": "ffe51a06a8477dd8c32c6af1002a46f577b81440f246bc3136bca2ce71c21462",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/garden-wow-g2.test.ts",
       "bytes": 7141,
       "sha256": "c640ecb92b2450bd994351b198e8b1a12a27d1214d7bd13aa4deee09d0c1eb0c",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/garden-wow-w1.test.ts",
       "bytes": 7701,
       "sha256": "a45473b04c59f72f2bf9551bcb821b9d580cc8fb132fc036ceb2383bd66d5855",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/garden-wow-w2.test.ts",
       "bytes": 11720,
       "sha256": "d6ec3d83ef5c9aa0accfebab24fc4d4c5eed401205e1242699d5df2b5c64089e",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/garden.test.ts",
       "bytes": 4236,
       "sha256": "4ef631b14732596b6e848162794da299e5574f69eaae603ab3e222a2e832223a",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/grant-lifecycle.test.ts",
       "bytes": 4503,
       "sha256": "99ffcd16564bfc2b0d039a80d203f8d47440208b3b7e92914b58a6fa2224ea79",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "tests/holiday-assets.test.ts",
+      "bytes": 4963,
+      "sha256": "662b7522270f0be175aff61e204161165a138b3d9390947fee1941f0253abc86",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/look-at-object.test.ts",
       "bytes": 3362,
       "sha256": "edf8bbef8182db727c8ff7a1a548f4b9287907df6ede738ed3378f1813fdf7e7",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/mound-display-height.test.ts",
       "bytes": 3265,
       "sha256": "8eca908abd88ed0ab2c392bb41106fd3d9e04a0e1ea1d56a5bcbced1a1537a43",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/oidc-token-exchange.test.ts",
       "bytes": 2547,
       "sha256": "1662f95522de244ff6fbf40cfb1c8b19a6bb9d689ea92e395322d6fe717b20ce",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/oidc.test.ts",
       "bytes": 2092,
       "sha256": "a4bb3e0718249eecbaa3227cb345632960c94d22674fd5e614d3c78b8f71c3ff",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/protocol-capability.test.ts",
       "bytes": 1137,
       "sha256": "e0b946f01a6d85eb2d41108428e664737e75761f174251cb193c4767f3c82576",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "tests/public-i18n.test.ts",
+      "bytes": 2174,
+      "sha256": "8b76b1ba4664883c0a4b5963a7b90659b88e4057903be1fe3f4ac2bdcd1b3463",
+      "origin": "generated"
     },
     {
       "path": "tests/public.test.ts",
-      "bytes": 3068,
-      "sha256": "b8a4545f483a2141835bc48857e40d359386ad5406dce359a8a7f86742c479f3",
+      "bytes": 3122,
+      "sha256": "52c5bf71e69e897fec7564e3ddaf53510b83b08297b8f01b86af95741c3f2c86",
       "origin": "generated"
     },
     {
       "path": "tests/public/budget.ts",
       "bytes": 646,
       "sha256": "9f1270bedcf71686ae94ed9a94143512a23c14a6b99f8cfc921aac4e263b226e",
-      "origin": "git-test-fixture:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git-test-fixture:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/public/entry.ts",
       "bytes": 45980,
       "sha256": "d0e2fafc246cd238187234a4774b5e1f1dc45f59599e3c23c4c5645adf4fcb09",
-      "origin": "git-test-fixture:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git-test-fixture:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/public/garden.spec.ts",
-      "bytes": 6551,
-      "sha256": "fec5575c8e5ddf6696a51ab4edd69d3afd21d00b3deb6600162ecd509d23dad2",
-      "origin": "git-test-fixture:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "bytes": 6575,
+      "sha256": "17bc78b387ab0163307eaaa995307fd7fd822082cbd9b295bc674629b1a843db",
+      "origin": "git-test-fixture:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/public/imported.spec.ts",
       "bytes": 4219,
       "sha256": "c8d06e6b1564880efffda16c507d1ce9095a467adba4a59fc5ea0212f8149eaa",
-      "origin": "git-test-fixture:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git-test-fixture:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/public/look-at-seats.spec.ts",
-      "bytes": 3207,
-      "sha256": "7ad336a0954da67e3ee17d40cc20fb88e9f8db87f42daca30d6645a663e0cc91",
-      "origin": "git-test-fixture:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "bytes": 3248,
+      "sha256": "76cd7c19813383a62454b9f2ad45e1ab6aef72f9481e3521d1a8a06ede4599e1",
+      "origin": "git-test-fixture:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/public/open-panels.ts",
       "bytes": 821,
       "sha256": "0f78f33887c4fda308c00b9bb82645ca8e8314722994fc128ef568da9dbc17bc",
-      "origin": "git-test-fixture:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git-test-fixture:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/public/setup.ts",
       "bytes": 312,
-      "sha256": "fd1422947c4bec0da8e734f0eaf236ee28e02081f2d5df8aafe8f751ca0efb76",
+      "sha256": "56d0bb5aa22f46b80b8e460c22cb8d5750f7e30dbf8cc46fc0b991d2a3affedb",
       "origin": "generated"
     },
     {
       "path": "tests/public/shelf.ts",
-      "bytes": 405,
-      "sha256": "430513014dfe9cea4e5d49008054d3a8b18aa8b489d19040c7e2619b382e5f8e",
-      "origin": "git-test-fixture:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "bytes": 1736,
+      "sha256": "7604db9e44d6827a2294222a0862b3958fc5958820bf424e809945e0b0a34eed",
+      "origin": "git-test-fixture:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/public/smoke.spec.ts",
-      "bytes": 1023,
-      "sha256": "37f04aceb407d6f0ab326251d0c695db2baf22087b8b09458274f8e4edac70b0",
+      "bytes": 1865,
+      "sha256": "4a0f2bd278efb9361b2a0b4e727fe61dfc759e29b6f5627362201e1d41cd017c",
       "origin": "generated"
     },
     {
       "path": "tests/public/sync.spec.ts",
       "bytes": 6709,
       "sha256": "10f16411b9e24494b5d62763edc846add872b10909d953158ed88f4ce04e064a",
-      "origin": "git-test-fixture:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git-test-fixture:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/public/wrangler.jsonc",
@@ -7156,132 +8444,162 @@
       "path": "tests/quick-tools-placement.test.ts",
       "bytes": 2111,
       "sha256": "111684ae70160796d330a211f910c6971c501c5b92baa2d7aa41ee296541cbd4",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/receipt-retry.test.ts",
       "bytes": 2142,
       "sha256": "308e3790c1ac8fccf7f9ed4a6dc90a92ff875fee78c765c7835d99d66e20cff5",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/rejection-words.test.ts",
       "bytes": 1031,
       "sha256": "5db937871ae932892ceaf673fd6919cec258a3b44a7f3217d9e1cf8b7108b64e",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/request-label.test.ts",
       "bytes": 1013,
       "sha256": "e8887666f0553ebc78f60c3e50139f01f10a6f558264b5e119ac4edb7b953c66",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/ribbon.test.ts",
       "bytes": 8530,
       "sha256": "31a015748cb6997c07fc8f70fbcb4fb0a3382f064169dcb991b894ca35416eeb",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/room-core.test.ts",
       "bytes": 5417,
       "sha256": "42d133ee7ed012ad33005d5cae1a0ae96bf867999c95d602ecb2de8ed6736434",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "tests/room-state.test.ts",
+      "bytes": 3106,
+      "sha256": "1006b01bcb3926aabae9dd93424ea87eccdb93a8d3b2b9cd621b47fad0bcdb2d",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/runtime/local-asset-gate.ts",
-      "bytes": 1599,
-      "sha256": "23ca6003e153a024eea4dcd0aa051c991ef4ba40979b2e5cfafdf6c5eb56917e",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "bytes": 2095,
+      "sha256": "c211ccecc8b74cd80a88beb95e31f1c3f96d787445b652858a017263e5f85e9f",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "tests/sand-edge-slope.test.ts",
+      "bytes": 7726,
+      "sha256": "9dc075e8bde3ee780b4e6e6b9212ec0322397141562e0791b8bbe782da5f61a6",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "tests/sand-sound.test.ts",
+      "bytes": 4370,
+      "sha256": "e40c8a967d76b6222daf492a92fdbe1aa2faab21ea312cf698feb4499d445f70",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/scene-snapshot-v2.test.ts",
       "bytes": 4575,
       "sha256": "a9562b09e84f362b51bc93c1ee9f37f00b34cd9f8f728af4d7e5f4087c018342",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "tests/shared-room-order.test.ts",
+      "bytes": 8735,
+      "sha256": "15dc464eeff84e12c5e79f7d78925201cd132b80eef1dbff5e62de8b62307cad",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/spray.test.ts",
       "bytes": 9247,
       "sha256": "5480f67167a543d8cc97cafa31eecacbebce3c3e862bb1e817f602dc3c0fcb1b",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/static-gate-f1-recheck.test.ts",
       "bytes": 2881,
       "sha256": "9826dfe7c963f09a1a94489c0600388aab7fca6f9d6910333a5093f1fff719c5",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/static-gate-non-author-review.test.ts",
       "bytes": 1046,
       "sha256": "f84bc483cefe656eb8c0de41c4567edb00928340004892f9b395dce9fc51b666",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/static-gate.test.ts",
-      "bytes": 4788,
-      "sha256": "ecf4276071203c07fd432a81c50da3e175c0cdd6c3786a21e4624862462939b6",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "bytes": 4820,
+      "sha256": "1a2aee4b2071819cc313e8b97756f07b55dea15e685ebdad1b77d72eb3f97554",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/telescope.test.ts",
       "bytes": 3134,
       "sha256": "cfdaf171ed00dc2847c117633e70e0139d99d98cdd13fc2494a914727a3a887b",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/tombstone-ttl.test.ts",
       "bytes": 2896,
       "sha256": "c347e8cdaa68402c2672c11f9f2962a2a99e88f2eb132e2c5c5a45a0af208a2a",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/tray-blue-wall.test.ts",
-      "bytes": 6061,
-      "sha256": "7d9c7d0d1071e4e300bf5262aa153bbc14122828b3c99ea4d4aedd57719f289f",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "bytes": 6273,
+      "sha256": "bc74b1090b91c7562cf6c9a2808eed08f4b1bb1f62a0db5fd35cb33f63c82666",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/tray-initial-surface.test.ts",
       "bytes": 1302,
       "sha256": "2aa6135fcaf6eca95576fc29dd1b1a227ccb2304611057bb97b40fd0c4081acf",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/tray-shapes.test.ts",
       "bytes": 7754,
       "sha256": "d921e833bbddacd2263609d4aecd0f456192abebcda08ab0bd26d24d9b24877e",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/tray-sync.test.ts",
       "bytes": 7035,
       "sha256": "8645b78ad1fcb0ac72171c19920dd939d030b2a15fac1c3885d547137490fec7",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "tests/tray-walk.test.ts",
+      "bytes": 6720,
+      "sha256": "bb6d80b668aa2e269c9f84cf3d6a5352a22ddab88d822caac58238387c65076e",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/tunnel-assets.test.ts",
       "bytes": 8872,
       "sha256": "f00c5f1eba25fca756c5f07e75828fe40d514c185a3554592fa4fa24bf4c99be",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/tunnel-gap.test.ts",
       "bytes": 3800,
       "sha256": "5f85a8117bd48533e16df52b100f319bdbbca3e69519c45a4749eb9d055c8736",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tests/ws-frame-budget.test.ts",
       "bytes": 2717,
       "sha256": "bd3d5e7bb694c7f2c6cee659ba2215d819abc4e35725585f06e6225d76b15904",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
-      "bytes": 3078,
-      "sha256": "908ace94c4e24d4d83766d6681f13ee4f94d4a67e18654dca2a1294a57af16e1",
+      "bytes": 3689,
+      "sha256": "afa41d3f2ab4626d7bff2bf9a88ff830b88a7cb7b43e0a20c5b5e043364078d9",
       "origin": "generated"
     },
     {
@@ -7294,67 +8612,133 @@
       "path": "tools/assets/build_garden_pbr_v3.py",
       "bytes": 2240,
       "sha256": "31492619048c407913694dd2cc2b0f383eb397894db28d2e99bd7f32e7432b7d",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tools/assets/build_garden_v2.py",
       "bytes": 18616,
       "sha256": "9a6760dec680dbc2d69026bf41cf2f18892758581eaa433f868820236118e2e7",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tools/assets/build_procedural_batch.mjs",
       "bytes": 9174,
       "sha256": "44823869cdc79c6bd149a6a9e131299c379a629decb82d177d2161b89a652728",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "tools/assets/christmas-v1.mjs",
+      "bytes": 3379,
+      "sha256": "db8f6b7494400839ea408202674e7480ad7a786795cfd85d3a9e0e5819acb44b",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tools/assets/cloth-v1.json",
       "bytes": 852,
       "sha256": "82e1f61d11f7d594d19fae26c31f800bae261bfc158b24c12478702157657bea",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tools/assets/cloth-v1/models.js",
       "bytes": 6004,
       "sha256": "4f44b22c365046954972b76f217497f2068a3a3e688eb76f421c3ca149fdefd1",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "tools/assets/display-room-card.mjs",
+      "bytes": 901,
+      "sha256": "678528a77507befffabcee4df46ca27907b08fde124e39d772e8c3c5b90a8cf4",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tools/assets/export_garden_pbr_v3.py",
       "bytes": 2353,
       "sha256": "b6ba3b928385aa003a8a0d59018a052affd9b5f75ee5749df38970f8859d6570",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "tools/assets/holidays-v1.mjs",
+      "bytes": 4091,
+      "sha256": "5cdcc4bb99549f7493591b923f8d160e9ec6ebecabd989bfa80cbc79a4c00434",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tools/assets/prepare_garden_pbr_v1.py",
       "bytes": 1754,
       "sha256": "711dcf46512a35de5cc0def5a1d06deb52827c109be20433f7e784bab60bb678",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tools/assets/tunnel-v1.json",
       "bytes": 1122,
       "sha256": "acea98b9b6279bcb78fb2b3e3d6bab43d7629ac0b8c5300b2e805a487f1295db",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tools/assets/tunnel-v1/models.js",
       "bytes": 10620,
       "sha256": "6b04c3ef7c0d2acf377fec42031d9e77f816642ba128cbb042e2c4126336df68",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "tools/blender/christmas_v1.py",
+      "bytes": 82095,
+      "sha256": "13f72c2c99872917ce89a07885893cb064397c9cfa31fd2b7ae4f8b5f0c24be3",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "tools/blender/display_room_v1.py",
+      "bytes": 29658,
+      "sha256": "22fc123f88c0ed6eef70064332fcb80b84eaf088c4d09830ed523c6a5248d1cf",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "tools/blender/holidays_v1.py",
+      "bytes": 98670,
+      "sha256": "0e8a30e421220d0bd0a62d1722ba3dee2282b910eeeeeb67361ea7855f8453bd",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "tools/blender/liberty_v1.py",
+      "bytes": 53088,
+      "sha256": "83aa2475aaf7741f30ae268d4d8850c31224214f8151d9bad445efc541a16b7d",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "tools/blender/thumbs_v703.py",
+      "bytes": 3433,
+      "sha256": "d04da3fdd8da57284885fd43ccbd096bf170e7ae7f98c1704a44f30aec22e6cd",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "tools/blender/tray_room_v1.py",
+      "bytes": 7868,
+      "sha256": "4e06e255805fe5ac5997a59bafd733422c0528233f96fd1351aa9bb794f41825",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tools/contracts.ts",
       "bytes": 11574,
       "sha256": "8fc076c6a2060c28663fdc86471c8db204b9a76152477a700b7b6d5a00d16966",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tools/create-dev-assets.ts",
       "bytes": 6374,
       "sha256": "1ef1d8f2f0e90e7f2c235eefda0e50b640f52feab991a5ce83e02684028ac8a7",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "tools/i18n/extract.d.mts",
+      "bytes": 244,
+      "sha256": "065e6d60f39180ccbcd6dcc84856fbde45e030241362bde7a6830023f3fba536",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
+    },
+    {
+      "path": "tools/i18n/extract.mjs",
+      "bytes": 3816,
+      "sha256": "7e9267ce82624ee249f1387972338bf5a0d81caeacec34535133147abb1e87f5",
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tools/public-contracts.ts",
@@ -7372,12 +8756,12 @@
       "path": "tools/verification/env-probe.mjs",
       "bytes": 6689,
       "sha256": "bd9a8a16cf49ae7dbff79405ad7f9b528922a72c280746e0030faad683db860b",
-      "origin": "git:4d35ad1fcfc6568eee7bb697ba54c945e0fc464d"
+      "origin": "git:604a4973bb6eed0ef8cefb02da64a316609cb6f3"
     },
     {
       "path": "tools/verify-public.mjs",
       "bytes": 3188,
-      "sha256": "d80c5b036f7edb8b6b32880d7deef587ab83b1fc1dd51d8c3be425abf454fe98",
+      "sha256": "2c3950e5684eee8570f346277efd6fc6e98a86c7e59ba0205ab404a6183bdf9c",
       "origin": "generated"
     },
     {
@@ -7397,11 +8781,75 @@
     "adventure-v1.json",
     "animals-v1.json",
     "animals-v2.json",
+    "art-packs-v593.json",
+    "art-packs-v702.json",
+    "art-shots-v16.json",
+    "art-shots-v17.json",
+    "art-shots-v18.json",
+    "art-shots-v19.json",
+    "art-shots-v2.json",
+    "art-shots-v21.json",
+    "art-shots-v22.json",
+    "art-shots-v23.json",
+    "art-shots-v24.json",
+    "art-shots-v25.json",
+    "art-shots-v28.json",
+    "art-shots-v29.json",
+    "art-shots-v3.json",
+    "art-shots-v30.json",
+    "art-shots-v33.json",
+    "art-shots-v36.json",
+    "art-shots-v37.json",
+    "art-shots-v38.json",
+    "art-shots-v39.json",
+    "art-shots-v42.json",
+    "art-shots-v43.json",
+    "art-shots-v44.json",
+    "art-shots-v45.json",
+    "art-shots-v46.json",
+    "art-shots-v47.json",
+    "art-shots-v48.json",
+    "art-shots-v49.json",
+    "art-shots-v593.json",
+    "art-shots-v7.json",
+    "art-shots-v702.json",
+    "art-shots-v703.json",
+    "art-thumbs.json",
+    "art-v1.json",
+    "art-v10.json",
+    "art-v11.json",
+    "art-v12.json",
+    "art-v13.json",
+    "art-v14.json",
+    "art-v15.json",
+    "art-v2.json",
+    "art-v20.json",
+    "art-v26.json",
+    "art-v27.json",
+    "art-v3.json",
+    "art-v31.json",
+    "art-v32.json",
+    "art-v34.json",
+    "art-v35.json",
+    "art-v4.json",
+    "art-v40.json",
+    "art-v41.json",
+    "art-v5.json",
+    "art-v50.json",
+    "art-v593.json",
+    "art-v6.json",
+    "art-v702.json",
+    "art-v703.json",
+    "art-v8.json",
+    "art-v9.json",
     "bits-v1.json",
     "blendercity-v1.json",
     "glbsymbol-v1.json",
+    "gobkit-v1.json",
     "houshin-v1.json",
     "olympians-v1.json",
+    "parts-v1.json",
+    "parts-v2.json",
     "pocketworld-v1.json",
     "polypizza-v1.json",
     "sunmoonlake-v1.json",
@@ -7411,6 +8859,6 @@
   ],
   "sourceArchive": {
     "path": "apps/web/public/source-code.zip",
-    "sha256": "4ad227b42c1b75960d4075d966c34238dcacb795d9c09df1355ce4d0008df14f"
+    "sha256": "40cc76f61a116879b9d3e1cfc71d89ec17d956fd9275690625d68faca411361e"
   }
 }
